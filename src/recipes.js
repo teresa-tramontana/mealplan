@@ -1448,6 +1448,158 @@ const RECIPES = [
       { icon: "mix", text: "Rühre {Ketchup}, {Sojasauce (salzreduziert)}, {Zucker} und 3 EL Wasser ein und lass alles 1 Minute köcheln. Gib die Eier zurück und mische sie vorsichtig unter.", timer: 60 },
       { icon: "serve", text: "Über den Reis geben und mit dem Grün der Frühlingszwiebeln bestreuen." }
     ]
+  },
+  {
+    id: "leberkaese", name: "Leberkäse mit Erdäpfelpüree und Spiegelei", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#C69A6A", "#F4ECDF", "#E9C98E", "#9FB07E"], kid: "",
+    ingredients: [
+      ["Leberkäse in Scheiben", 400, "g", "meat"], ["Mehlige Erdäpfel", 700, "g", "veg"], ["Milch", 150, "ml", "fresh"], ["Butter", 30, "g", "fresh"], ["Eier", 3, "Stk", "fresh"], ["Öl", 2, "EL", "pantry"], ["Essiggurkerl", 4, "Stk", "dry"], ["Schnittlauch", 0.5, "Bund", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in grobe Stücke und koche sie in Salzwasser 15 bis 18 Minuten, bis sie ganz weich sind.", timer: 1020 },
+      { icon: "pan", text: "Erhitze die Hälfte von {Öl} in einer großen Pfanne auf mittlerer Hitze. Brate {Leberkäse in Scheiben} pro Seite 3 Minuten, bis er außen knusprig braun ist. Warm halten.", timer: 360 },
+      { icon: "mix", text: "Gieß die Erdäpfel ab. Erwärme {Milch} kurz und stampfe die Erdäpfel mit Milch und {Butter} zu einem cremigen Püree. Mit Salz abschmecken." },
+      { icon: "pan", text: "Gib das restliche Öl in die Pfanne und brate {Eier} 3 Minuten als Spiegeleier, bis das Eiweiß ganz fest ist.", timer: 180 },
+      { icon: "chop", text: "Schneide {Schnittlauch} in feine Röllchen und {Essiggurkerl} der Länge nach in Viertel." },
+      { icon: "serve", text: "Püree und Leberkäse auf die Teller geben, das Spiegelei darauflegen und mit Schnittlauch bestreuen. Die Gurkerl daneben legen." }
+    ]
+  },
+  {
+    id: "krautstrudel", name: "Krautstrudel mit Speck", origin: "Österreich", flag: "AT", time: 25, wait: 30,
+    colors: ["#E8D2B0", "#F4ECDF", "#9FB07E", "#C69A6A"], kid: "",
+    ingredients: [
+      ["Strudelteig (Kühlregal)", 1, "Packung", "fresh"], ["Weißkraut", 500, "g", "veg"], ["Speckwürfel", 100, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Kümmel", 0.5, "TL", "pantry"], ["Sauerrahm", 125, "g", "fresh"], ["Butter", 40, "g", "fresh"], ["Eier", 1, "Stk", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Entferne den harten Strunk von {Weißkraut} und schneide das Kraut in feine Streifen von etwa 3 mm. Schäle {Zwiebel} und hacke sie fein." },
+      { icon: "pan", text: "Brate {Speckwürfel} in einer großen Pfanne auf mittlerer Hitze 3 Minuten, bis sie Fett abgeben. Gib Zwiebel dazu und brate sie 2 Minuten glasig.", timer: 300 },
+      { icon: "pan", text: "Gib das Kraut und {Kümmel} dazu, salze und pfeffere es und brate alles unter Rühren 10 Minuten, bis das Kraut weich und leicht gebräunt ist. Abkühlen lassen und {Sauerrahm} unterrühren.", timer: 600 },
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor und lege ein Blech mit Backpapier aus. Schmilz {Butter} in einem kleinen Topf." },
+      { icon: "mix", text: "Leg zwei Blätter von {Strudelteig (Kühlregal)} übereinander auf ein Küchentuch und bestreiche sie mit Butter. Verteile die Füllung auf dem unteren Drittel, lass rundum 3 cm Rand frei, schlag die Seiten ein und roll den Strudel mithilfe des Tuchs auf." },
+      { icon: "oven", text: "Leg den Strudel mit der Naht nach unten aufs Blech, bestreiche ihn mit verquirltem {Eier} und backe ihn 25 bis 30 Minuten, bis er goldbraun und knusprig ist.", timer: 1800 },
+      { icon: "serve", text: "5 Minuten abkühlen lassen und in Stücke schneiden. Dazu passt ein Joghurt-Schnittlauch-Dip." }
+    ]
+  },
+  {
+    id: "knoedelmitei", name: "Geröstete Knödel mit Ei und Vogerlsalat", origin: "Österreich", flag: "AT", time: 20,
+    colors: ["#E9C98E", "#F4ECDF", "#8FAE7F", "#C8743F"], kid: "",
+    ingredients: [
+      ["Semmelknödel (fertig)", 4, "Stk", "fresh"], ["Eier", 4, "Stk", "fresh"], ["Milch", 3, "EL", "fresh"], ["Butterschmalz", 2, "EL", "pantry"], ["Schnittlauch", 0.5, "Bund", "veg"], ["Vogerlsalat", 100, "g", "veg"], ["Kürbiskernöl", 2, "EL", "pantry"], ["Apfelessig", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Semmelknödel (fertig)} in 1 cm dicke Scheiben und dann in Würfel. Schneide {Schnittlauch} in feine Röllchen." },
+      { icon: "pan", text: "Erhitze {Butterschmalz} in einer großen Pfanne auf mittlerer Hitze. Röste die Knödelwürfel 6 bis 8 Minuten, wende sie dabei öfter, bis sie rundum goldbraun und knusprig sind.", timer: 480 },
+      { icon: "mix", text: "Verquirle {Eier} mit {Milch} und einer Prise Salz." },
+      { icon: "pan", text: "Gieß die Eier über die Knödel und schieb alles 2 Minuten langsam zusammen, bis das Ei gestockt, aber noch saftig ist. Den halben Schnittlauch unterheben.", timer: 120 },
+      { icon: "mix", text: "Wasche {Vogerlsalat} gut und schleudere ihn trocken. Verrühre {Apfelessig}, {Kürbiskernöl}, 1 EL Wasser und eine Prise Salz und mische den Salat damit an." },
+      { icon: "serve", text: "Knödel mit Ei auf die Teller geben, mit dem restlichen Schnittlauch bestreuen und den Salat dazu servieren." }
+    ]
+  },
+  {
+    id: "reisauflauf", name: "Apfel-Reisauflauf", origin: "Österreich", flag: "AT", time: 20, wait: 35,
+    colors: ["#E9C98E", "#F4ECDF", "#D99C8A", "#C69A6A"], kid: "",
+    ingredients: [
+      ["Milchreis", 200, "g", "dry"], ["Milch", 800, "ml", "fresh"], ["Äpfel", 2, "Stk", "veg"], ["Eier", 2, "Stk", "fresh"], ["Zucker", 40, "g", "pantry"], ["Vanillezucker", 1, "Packung", "pantry"], ["Zimt", 1, "TL", "pantry"], ["Butter", 20, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "boil", text: "Bring {Milch} mit {Vanillezucker} und einer Prise Salz in einem mittleren Topf zum Kochen. Rühre {Milchreis} ein und lass ihn auf kleinster Flamme mit Deckel 20 Minuten quellen. Ab und zu umrühren, damit nichts anbrennt.", timer: 1200 },
+      { icon: "chop", text: "Heize den Ofen auf 180 Grad Ober-/Unterhitze vor. Fette eine Auflaufform mit etwas von {Butter} ein. Schäle {Äpfel}, entferne das Kerngehäuse und schneide sie in dünne Spalten." },
+      { icon: "mix", text: "Trenne {Eier}. Rühre die Dotter und die Hälfte von {Zucker} unter den etwas abgekühlten Milchreis." },
+      { icon: "mix", text: "Schlag das Eiweiß mit dem restlichen Zucker steif und heb es vorsichtig unter den Reis." },
+      { icon: "oven", text: "Fülle die Hälfte des Reises in die Form, leg die Apfelspalten darauf und streu {Zimt} darüber. Den restlichen Reis darauf verteilen und mit Butterflocken belegen. 30 bis 35 Minuten backen, bis die Oberfläche goldbraun ist.", timer: 2100 },
+      { icon: "serve", text: "Kurz abkühlen lassen und warm servieren, gerne mit Apfelmus oder Kompott." }
+    ]
+  },
+  {
+    id: "kohlsprossengnocchi", name: "Gnocchi-Pfanne mit Kohlsprossen und Speck", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#7F9E5E", "#F4ECDF", "#E9C98E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Gnocchi (Kühlregal)", 600, "g", "fresh"], ["Kohlsprossen", 400, "g", "veg"], ["Speckwürfel", 100, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Schlagobers", 150, "ml", "fresh"], ["Parmesan", 40, "g", "fresh"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "chop", text: "Putze {Kohlsprossen}: schneide den Strunk ab, entferne welke Blätter und halbiere sie. Schäle {Zwiebel} und schneide sie in feine Streifen." },
+      { icon: "boil", text: "Koche die Kohlsprossen in Salzwasser 5 Minuten vor, bis sie fast weich sind. Abgießen.", timer: 300 },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf mittlerer bis starker Hitze. Brate {Gnocchi (Kühlregal)} 6 Minuten, bis sie rundum goldbraun sind. Aus der Pfanne nehmen.", timer: 360 },
+      { icon: "pan", text: "Brate {Speckwürfel} und Zwiebel in derselben Pfanne 3 Minuten. Gib die Kohlsprossen mit der Schnittfläche nach unten dazu und brate sie 4 Minuten, bis sie Farbe bekommen.", timer: 420 },
+      { icon: "boil", text: "Gieß {Schlagobers} dazu, gib die Gnocchi zurück und lass alles 2 Minuten köcheln, bis die Sauce cremig ist. Mit Salz und Pfeffer abschmecken.", timer: 120 },
+      { icon: "serve", text: "Reibe {Parmesan} darüber und serviere die Pfanne gleich." }
+    ]
+  },
+  {
+    id: "ofensaibling", name: "Saibling vom Blech mit Kräuter-Erdäpfeln", origin: "Österreich", flag: "AT", time: 20, wait: 30,
+    colors: ["#E39B4F", "#F4F1EA", "#7F9E5E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Saiblingsfilets mit Haut", 4, "Stk", "meat"], ["Kleine Erdäpfel (Drillinge)", 700, "g", "veg"], ["Karotten", 3, "Stk", "veg"], ["Olivenöl", 3, "EL", "pantry"], ["Zitrone", 1, "Stk", "veg"], ["Dille oder Petersilie", 0.5, "Bund", "veg"], ["Butter", 20, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Lege ein Backblech mit Backpapier aus." },
+      { icon: "chop", text: "Wasche {Kleine Erdäpfel (Drillinge)} und halbiere sie. Schäle {Karotten} und schneide sie schräg in 1 cm dicke Scheiben." },
+      { icon: "oven", text: "Mische Erdäpfel und Karotten auf dem Blech mit {Olivenöl} und Salz. Backe alles 20 Minuten, bis die Erdäpfel fast weich sind.", timer: 1200 },
+      { icon: "chop", text: "Schneide {Zitrone} in dünne Scheiben. Tupfe {Saiblingsfilets mit Haut} trocken, fahre mit den Fingern darüber und zieh Gräten mit einer Pinzette heraus. Salze die Filets." },
+      { icon: "oven", text: "Schiebe das Gemüse zur Seite, lege die Filets mit der Haut nach unten in die Mitte, Zitronenscheiben und Butterflöckchen von {Butter} darauf. Noch 10 Minuten backen, bis der Fisch sich leicht mit der Gabel zerteilen lässt.", timer: 600 },
+      { icon: "serve", text: "Hacke {Dille oder Petersilie} fein, streu sie über Fisch und Erdäpfel und serviere alles direkt vom Blech." }
+    ]
+  },
+  {
+    id: "fischcurry", name: "Mildes Fisch-Kokos-Curry mit Reis", origin: "Indien", flag: "IN", time: 25,
+    colors: ["#E9C98E", "#F5F1E8", "#8FAE7F", "#D98E5A"], kid: "",
+    ingredients: [
+      ["Basmatireis", 250, "g", "dry"], ["Weißfischfilet (z. B. Kabeljau)", 400, "g", "meat"], ["Kokosmilch", 400, "ml", "dry"], ["Passierte Paradeiser", 200, "g", "dry"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Ingwer", 2, "cm", "veg"], ["Milde Currypaste oder Currypulver", 2, "TL", "pantry"], ["Erbsen", 150, "g", "frozen"], ["Öl", 1, "EL", "pantry"], ["Limette", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Basmatireis} nach Packungsangabe, etwa 12 Minuten.", timer: 720 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Presse {Knoblauch}. Schäle {Ingwer} mit einem Teelöffel und reibe ihn fein. Schneide {Weißfischfilet (z. B. Kabeljau)} in 3 cm große Stücke." },
+      { icon: "pan", text: "Erhitze {Öl} in einem breiten Topf auf mittlerer Hitze. Brate die Zwiebel 3 Minuten glasig, dann Knoblauch, Ingwer und {Milde Currypaste oder Currypulver} 1 Minute, bis es duftet.", timer: 240 },
+      { icon: "boil", text: "Gieß {Kokosmilch} und {Passierte Paradeiser} dazu und lass die Sauce 5 Minuten köcheln. Mit Salz abschmecken.", timer: 300 },
+      { icon: "boil", text: "Leg den Fisch und {Erbsen} in die Sauce und lass alles mit Deckel auf kleiner Flamme 5 Minuten ziehen, bis der Fisch weiß ist und leicht zerfällt. Nicht mehr umrühren, damit er ganz bleibt.", timer: 300 },
+      { icon: "serve", text: "Schneide {Limette} in Spalten und serviere das Curry mit Reis und Limette zum Beträufeln." }
+    ]
+  },
+  {
+    id: "gyozapfanne", name: "Knusprige Gyoza-Pfanne mit Gemüse", origin: "Japan", flag: "JP", time: 20,
+    colors: ["#E9C98E", "#F5F1E8", "#8FAE7F", "#C8743F"], kid: "",
+    ingredients: [
+      ["Gyoza mit Huhn oder Gemüse (TK)", 600, "g", "frozen"], ["Pak Choi", 2, "Stk", "veg"], ["Karotten", 2, "Stk", "veg"], ["Öl", 2, "EL", "pantry"], ["Sojasauce (salzreduziert)", 3, "EL", "pantry"], ["Reisessig", 1, "EL", "pantry"], ["Sesam", 1, "EL", "pantry"], ["Sushi- oder Jasminreis", 150, "g", "dry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Sushi- oder Jasminreis} mit der eineinhalbfachen Menge Wasser auf und lass ihn mit Deckel auf kleinster Flamme 15 Minuten quellen.", timer: 900 },
+      { icon: "chop", text: "Schneide {Pak Choi} der Länge nach in Viertel und wasche ihn gut. Schäle {Karotten} und schneide sie in dünne Stifte." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen beschichteten Pfanne mit Deckel auf mittlerer bis starker Hitze. Leg {Gyoza mit Huhn oder Gemüse (TK)} mit der flachen Seite nach unten hinein und brate sie 3 Minuten, bis die Unterseite goldbraun ist.", timer: 180 },
+      { icon: "boil", text: "Gieß 100 ml Wasser dazu, leg Karotten und Pak Choi um die Gyoza, Deckel drauf und alles 6 Minuten dämpfen, bis das Wasser verdampft und die Teigtaschen glasig sind.", timer: 360 },
+      { icon: "mix", text: "Verrühre {Sojasauce (salzreduziert)} und {Reisessig} zu einer Dip-Sauce." },
+      { icon: "serve", text: "Gyoza und Gemüse mit Reis anrichten, mit {Sesam} bestreuen und die Sauce zum Dippen dazustellen." }
+    ]
+  },
+  {
+    id: "enchiladas", name: "Enchiladas mit Huhn, Bohnen und Käse", origin: "Mexiko", flag: "MX", time: 25, wait: 20,
+    colors: ["#C9503A", "#F4ECDF", "#E9C98E", "#7F9E5E"], kid: "",
+    ingredients: [
+      ["Weizentortillas", 6, "Stk", "bread"], ["Hühnerbrust", 350, "g", "meat"], ["Schwarze Bohnen (Dose)", 1, "Dose", "dry"], ["Mais (Dose)", 150, "g", "dry"], ["Passierte Paradeiser", 500, "g", "dry"], ["Kreuzkümmel", 1, "TL", "pantry"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Geriebener Käse", 150, "g", "fresh"], ["Sauerrahm", 125, "g", "fresh"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor." },
+      { icon: "chop", text: "Schneide {Hühnerbrust} in kleine Würfel von etwa 1 cm. Gieß {Schwarze Bohnen (Dose)} und {Mais (Dose)} in ein Sieb und spül sie ab." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf starker Hitze. Brate das Huhn 5 Minuten, bis es nicht mehr rosa ist. Würze mit {Kreuzkümmel}, {Paprikapulver edelsüß} und Salz, gib Bohnen, Mais und 4 EL von {Passierte Paradeiser} dazu und vermische alles.", timer: 300 },
+      { icon: "mix", text: "Würze die restlichen Paradeiser mit Salz und streich ein Drittel davon in eine Auflaufform. Verteile die Füllung auf {Weizentortillas}, streu etwas von {Geriebener Käse} darauf und roll sie auf." },
+      { icon: "oven", text: "Leg die Rollen mit der Naht nach unten in die Form, gieß die restliche Paradeisersauce darüber und streu den übrigen Käse darauf. 18 bis 20 Minuten backen, bis der Käse goldbraun blubbert.", timer: 1200 },
+      { icon: "serve", text: "Mit je einem Klecks {Sauerrahm} servieren. Fürs leichtere Essen die Rollen halbieren." }
+    ]
+  },
+  {
+    id: "moussaka", name: "Schnelle Erdäpfel-Moussaka", origin: "Griechenland", flag: "GR", time: 30, wait: 30,
+    colors: ["#7A4E33", "#F4ECDF", "#E9C98E", "#8C3A5B"], kid: "",
+    ingredients: [
+      ["Melanzani", 1, "Stk", "veg"], ["Festkochende Erdäpfel", 500, "g", "veg"], ["Lammfaschiertes oder Rinderfaschiertes", 400, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 1, "Zehe", "veg"], ["Passierte Paradeiser", 400, "g", "dry"], ["Zimt", 0.5, "TL", "pantry"], ["Griechischer Joghurt", 250, "g", "fresh"], ["Eier", 1, "Stk", "fresh"], ["Geriebener Käse", 60, "g", "fresh"], ["Olivenöl", 3, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Schneide {Melanzani} und geschälte {Festkochende Erdäpfel} in 5 mm dünne Scheiben. Leg beides auf ein Blech mit Backpapier, bestreiche es mit {Olivenöl}, salze es und backe es 15 Minuten vor.", timer: 900 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Presse {Knoblauch}." },
+      { icon: "pan", text: "Brate {Lammfaschiertes oder Rinderfaschiertes} in einer großen Pfanne auf starker Hitze 5 Minuten krümelig. Gib Zwiebel und Knoblauch dazu und brate sie 2 Minuten mit.", timer: 420 },
+      { icon: "boil", text: "Rühre {Passierte Paradeiser} und {Zimt} ein, salze und pfeffere und lass die Sauce 8 Minuten einköcheln, bis sie dick ist.", timer: 480 },
+      { icon: "mix", text: "Verrühre {Griechischer Joghurt}, {Eier} und die Hälfte von {Geriebener Käse} mit einer Prise Salz." },
+      { icon: "oven", text: "Schichte in einer Auflaufform Erdäpfel, Fleischsauce und Melanzani übereinander. Streich die Joghurtcreme darauf und streu den restlichen Käse darüber. 25 bis 30 Minuten backen, bis die Oberfläche goldbraun ist.", timer: 1800 },
+      { icon: "serve", text: "10 Minuten ruhen lassen, dann in Stücke schneiden." }
+    ]
   }
 ];
 
@@ -1461,6 +1613,7 @@ const TAGS = {
   couscous: ["vegetarisch", "orientalisch", "pfanne"], lohikeitto: ["fisch", "suppe", "nordisch", "topf"],
   erbsenpasta: ["vegetarisch", "pasta", "mediterran"], tortilla: ["vegetarisch", "ei", "pfanne", "mediterran"],
   cremespinat: ["vegetarisch", "pfanne", "österreichisch", "ei"], ofenbackhuhn: ["huhn", "ofen", "österreichisch", "fingerfood"], lauchnudelauflauf: ["fleisch", "ofen", "auflauf", "österreichisch", "pasta", "rahm"], schupfnudeln: ["fleisch", "pfanne", "österreichisch"], forellemuellerin: ["fisch", "pfanne", "österreichisch"], wuerstelschlafrock: ["fleisch", "ofen", "österreichisch", "fingerfood"], thaibasilhuhn: ["huhn", "pfanne", "asiatisch", "reis"], sorrentina: ["vegetarisch", "ofen", "auflauf", "mediterran"], kofta: ["faschiert", "pfanne", "orientalisch", "fingerfood"], tomatenei: ["vegetarisch", "pfanne", "asiatisch", "reis", "ei"],
+  leberkaese: ["fleisch", "pfanne", "österreichisch", "ei"], krautstrudel: ["fleisch", "ofen", "österreichisch"], knoedelmitei: ["vegetarisch", "pfanne", "österreichisch", "ei"], reisauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], kohlsprossengnocchi: ["fleisch", "pfanne", "österreichisch", "rahm"], ofensaibling: ["fisch", "ofen", "österreichisch"], fischcurry: ["fisch", "topf", "orientalisch", "reis"], gyozapfanne: ["fleisch", "pfanne", "asiatisch"], enchiladas: ["huhn", "ofen", "auflauf", "fingerfood"], moussaka: ["faschiert", "ofen", "auflauf", "mediterran"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
