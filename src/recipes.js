@@ -1600,6 +1600,157 @@ const RECIPES = [
       { icon: "oven", text: "Schichte in einer Auflaufform Erdäpfel, Fleischsauce und Melanzani übereinander. Streich die Joghurtcreme darauf und streu den restlichen Käse darüber. 25 bis 30 Minuten backen, bis die Oberfläche goldbraun ist.", timer: 1800 },
       { icon: "serve", text: "10 Minuten ruhen lassen, dann in Stücke schneiden." }
     ]
+  },
+  {
+    id: "cevapcici", name: "Ćevapčići mit Petersilerdäpfeln und Zwiebelsenf", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#7A4E33", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Gemischtes Faschiertes", 500, "g", "meat"], ["Knoblauch", 2, "Zehe", "veg"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Natron", 0.25, "TL", "pantry"], ["Kleine Erdäpfel (Drillinge)", 700, "g", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Senf", 3, "EL", "pantry"], ["Petersilie", 0.5, "Bund", "veg"], ["Butter", 20, "g", "fresh"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Kleine Erdäpfel (Drillinge)} mit Schale in Salzwasser 18 Minuten, bis sie weich sind.", timer: 1080 },
+      { icon: "mix", text: "Presse {Knoblauch} zu {Gemischtes Faschiertes}. Gib {Paprikapulver edelsüß}, {Natron}, 1 TL Salz und 3 EL kaltes Wasser dazu und knete alles 2 Minuten kräftig durch, bis die Masse klebrig ist." },
+      { icon: "chop", text: "Forme mit nassen Händen etwa 18 fingerdicke Röllchen von 7 cm Länge. Schäle {Zwiebel} und hacke sie sehr fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf mittlerer bis starker Hitze. Brate die Ćevapčići 8 bis 10 Minuten und wende sie immer wieder, bis sie rundum braun und innen durch sind.", timer: 600 },
+      { icon: "mix", text: "Rühre die Hälfte der Zwiebel unter {Senf}. Hacke {Petersilie} fein." },
+      { icon: "mix", text: "Gieß die Erdäpfel ab, halbiere sie und schwenk sie mit {Butter}, Petersilie und Salz." },
+      { icon: "serve", text: "Ćevapčići mit den Erdäpfeln, dem Zwiebelsenf und der restlichen rohen Zwiebel servieren." }
+    ]
+  },
+  {
+    id: "kohlrabigratin", name: "Kohlrabi-Erdäpfel-Gratin mit Schinken", origin: "Österreich", flag: "AT", time: 20, wait: 40,
+    colors: ["#E8D2B0", "#F4ECDF", "#9FB07E", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Kohlrabi", 2, "Stk", "veg"], ["Festkochende Erdäpfel", 500, "g", "veg"], ["Kochschinken", 120, "g", "meat"], ["Schlagobers", 250, "ml", "fresh"], ["Milch", 150, "ml", "fresh"], ["Knoblauch", 1, "Zehe", "veg"], ["Geriebener Käse", 100, "g", "fresh"], ["Butter", 1, "EL", "fresh"], ["Muskatnuss", 0, "", "pantry"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 190 Grad Ober-/Unterhitze vor. Fette eine Auflaufform mit {Butter} ein." },
+      { icon: "chop", text: "Schäle {Kohlrabi} und {Festkochende Erdäpfel} und hobel oder schneide beides in 3 mm dünne Scheiben. Schneide {Kochschinken} in Streifen." },
+      { icon: "boil", text: "Gib {Schlagobers} und {Milch} in einen Topf, presse {Knoblauch} dazu und würze mit 1 TL Salz, Pfeffer und etwas {Muskatnuss}. Kurz aufkochen lassen." },
+      { icon: "mix", text: "Schichte Kohlrabi, Erdäpfel und Schinken dachziegelartig in die Form. Gieß die heiße Rahmmilch darüber, sie soll das Gemüse fast bedecken." },
+      { icon: "oven", text: "Streu {Geriebener Käse} darüber und backe das Gratin 35 bis 40 Minuten, bis das Gemüse weich ist (Messerprobe) und der Käse goldbraun.", timer: 2400 },
+      { icon: "serve", text: "10 Minuten ruhen lassen, damit die Sauce etwas fester wird. Dazu passt grüner Salat." }
+    ]
+  },
+  {
+    id: "gebackenerkarfiol", name: "Gebackener Karfiol mit Sauce Tartare", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E9C98E", "#F4ECDF", "#8FAE7F", "#C8743F"], kid: "",
+    ingredients: [
+      ["Karfiol", 1, "Stk", "veg"], ["Eier", 2, "Stk", "fresh"], ["Glattes Mehl", 4, "EL", "pantry"], ["Semmelbrösel", 120, "g", "bread"], ["Öl zum Herausbacken", 200, "ml", "pantry"], ["Mayonnaise", 3, "EL", "pantry"], ["Naturjoghurt", 4, "EL", "fresh"], ["Essiggurkerl", 3, "Stk", "dry"], ["Zitrone", 1, "Stk", "veg"], ["Petersilerdäpfel oder Reis als Beilage", 500, "g", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Petersilerdäpfel oder Reis als Beilage} nach Wunsch: Erdäpfel geschält 18 Minuten in Salzwasser oder Reis nach Packung.", timer: 1080 },
+      { icon: "chop", text: "Teile {Karfiol} in mundgerechte Röschen. Koche sie in Salzwasser 4 Minuten vor, bis sie bissfest sind, und lass sie in einem Sieb gut abtropfen und abkühlen.", timer: 240 },
+      { icon: "mix", text: "Stell drei tiefe Teller auf: {Glattes Mehl}, verquirlte {Eier} mit einer Prise Salz und {Semmelbrösel}. Wende die Röschen nacheinander darin." },
+      { icon: "pan", text: "Erhitze {Öl zum Herausbacken} in einer tiefen Pfanne auf mittlerer Hitze, bis an einem Holzlöffelstiel kleine Bläschen aufsteigen. Back die Röschen portionsweise 3 bis 4 Minuten rundum goldbraun. Auf Küchenpapier abtropfen lassen.", timer: 240 },
+      { icon: "mix", text: "Hacke {Essiggurkerl} fein und verrühre sie mit {Mayonnaise}, {Naturjoghurt} und etwas Saft von {Zitrone} zur Sauce Tartare." },
+      { icon: "serve", text: "Karfiol mit Sauce Tartare, Zitronenspalten und der Beilage servieren." }
+    ]
+  },
+  {
+    id: "wienerschnitzel", name: "Wiener Schnitzel vom Schwein mit Erdäpfel-Gurken-Salat", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#D9A066", "#F4ECDF", "#8FAE7F", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Schweinsschnitzel", 450, "g", "meat"], ["Eier", 2, "Stk", "fresh"], ["Glattes Mehl", 4, "EL", "pantry"], ["Semmelbrösel", 120, "g", "bread"], ["Butterschmalz", 150, "g", "pantry"], ["Speckige Erdäpfel", 500, "g", "veg"], ["Salatgurke", 0.5, "Stk", "veg"], ["Apfelessig", 3, "EL", "pantry"], ["Zitrone", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Speckige Erdäpfel} mit Schale in Salzwasser 20 Minuten, bis sie weich sind.", timer: 1200 },
+      { icon: "chop", text: "Leg {Schweinsschnitzel} zwischen Frischhaltefolie und klopf sie 4 mm dünn. Salze sie auf beiden Seiten." },
+      { icon: "mix", text: "Stell drei tiefe Teller auf: {Glattes Mehl}, mit einer Gabel verquirlte {Eier} und {Semmelbrösel}. Wende jedes Schnitzel in Mehl, zieh es durchs Ei und leg es locker in die Brösel. Nicht festdrücken, dann wird die Panier schön wellig." },
+      { icon: "pan", text: "Erhitze {Butterschmalz} in einer großen Pfanne auf mittlerer bis starker Hitze, etwa 1 cm hoch. Back die Schnitzel pro Seite 2 bis 3 Minuten goldbraun und schwenk die Pfanne dabei leicht, damit Fett über die Oberseite schwappt. Auf Küchenpapier abtropfen lassen.", timer: 300 },
+      { icon: "chop", text: "Schäle die warmen Erdäpfel und schneide sie in dünne Scheiben. Hobel {Salatgurke} dünn dazu. Mische alles mit {Apfelessig}, 3 EL warmem Wasser, Salz und Pfeffer." },
+      { icon: "serve", text: "Schnitzel mit Spalten von {Zitrone} und dem Salat servieren." }
+    ]
+  },
+  {
+    id: "spaetzleauflauf", name: "Spinat-Spätzle-Auflauf mit Käse", origin: "Österreich", flag: "AT", time: 15, wait: 20,
+    colors: ["#7F9E5E", "#F4ECDF", "#E9C98E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Spätzle (Kühlregal)", 500, "g", "fresh"], ["Blattspinat (TK)", 300, "g", "frozen"], ["Zwiebel", 1, "Stk", "veg"], ["Schlagobers", 200, "ml", "fresh"], ["Eier", 2, "Stk", "fresh"], ["Bergkäse", 150, "g", "fresh"], ["Butter", 1, "EL", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Taue {Blattspinat (TK)} in einem Topf mit 3 EL Wasser 5 Minuten auf, dann gut ausdrücken.", timer: 300 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Reibe {Bergkäse} grob." },
+      { icon: "pan", text: "Lass {Butter} in einer Pfanne schmelzen und dünste die Zwiebel 3 Minuten glasig. Gib den Spinat dazu und würze mit Salz und Pfeffer.", timer: 180 },
+      { icon: "mix", text: "Verquirle {Schlagobers} und {Eier} mit einer Prise Salz. Mische {Spätzle (Kühlregal)}, Spinat und die Hälfte des Käses in einer Auflaufform." },
+      { icon: "oven", text: "Gieß die Eiersahne darüber, streu den restlichen Käse darauf und backe den Auflauf 20 Minuten, bis er gestockt und oben goldbraun ist.", timer: 1200 },
+      { icon: "serve", text: "Kurz ruhen lassen und servieren. Dazu passt Tomatensalat." }
+    ]
+  },
+  {
+    id: "putenspiesse", name: "Putenspießchen mit Petersilreis und Joghurtsauce", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E9C98E", "#F4ECDF", "#8FAE7F", "#C8743F"], kid: "",
+    ingredients: [
+      ["Putenbrust", 450, "g", "meat"], ["Zucchini", 1, "Stk", "veg"], ["Olivenöl", 3, "EL", "pantry"], ["Zitrone", 1, "Stk", "veg"], ["Langkornreis", 200, "g", "dry"], ["Petersilie", 1, "Bund", "veg"], ["Naturjoghurt", 200, "g", "fresh"], ["Knoblauch", 1, "Zehe", "veg"], ["Holzspieße", 8, "Stk", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Langkornreis} nach Packung in Salzwasser, etwa 12 Minuten.", timer: 720 },
+      { icon: "chop", text: "Schneide {Putenbrust} in 3 cm große Würfel. Schneide {Zucchini} in 1 cm dicke Scheiben und diese halbieren." },
+      { icon: "mix", text: "Mische Pute und Zucchini mit 2 EL von {Olivenöl}, abgeriebener Schale und etwas Saft von {Zitrone}, Salz und Pfeffer. Stecke alles abwechselnd auf {Holzspieße}." },
+      { icon: "pan", text: "Erhitze das restliche Öl in einer großen Pfanne auf mittlerer bis starker Hitze. Brate die Spieße 8 bis 10 Minuten, wende sie dabei, bis das Fleisch rundum gebräunt und innen nicht mehr rosa ist.", timer: 600 },
+      { icon: "mix", text: "Hacke {Petersilie} fein und mische die Hälfte unter den Reis. Verrühre {Naturjoghurt} mit gepresstem {Knoblauch}, Salz und der restlichen Petersilie." },
+      { icon: "serve", text: "Spieße mit Petersilreis und Joghurtsauce servieren." }
+    ]
+  },
+  {
+    id: "bamigoreng", name: "Mildes Bami Goreng mit Huhn", origin: "Indonesien", flag: "ID", time: 25,
+    colors: ["#C8743F", "#F5F1E8", "#8FAE7F", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Mie-Nudeln", 250, "g", "dry"], ["Hühnerbrust", 350, "g", "meat"], ["Karotten", 2, "Stk", "veg"], ["Chinakohl", 0.25, "Stk", "veg"], ["Frühlingszwiebeln", 2, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Eier", 2, "Stk", "fresh"], ["Süße Sojasauce (Kecap Manis)", 3, "EL", "pantry"], ["Sojasauce (salzreduziert)", 1, "EL", "pantry"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Mie-Nudeln} nach Packung, meist 4 Minuten. Abgießen und kalt abspülen, damit sie nicht kleben.", timer: 240 },
+      { icon: "chop", text: "Schneide {Hühnerbrust} in dünne Streifen. Schäle {Karotten} und schneide sie in feine Stifte. Schneide {Chinakohl} in Streifen und {Frühlingszwiebeln} in Ringe. Hacke {Knoblauch} fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einem Wok oder einer großen Pfanne auf starker Hitze. Brate das Huhn 4 Minuten, bis es nicht mehr rosa ist, und schieb es an den Rand.", timer: 240 },
+      { icon: "pan", text: "Brate Knoblauch und Karotten 2 Minuten, dann Chinakohl und das Weiße der Frühlingszwiebeln 2 Minuten. Schlag {Eier} in die Mitte und rühr sie 1 Minute, bis sie stocken.", timer: 300 },
+      { icon: "pan", text: "Gib die Nudeln, {Süße Sojasauce (Kecap Manis)} und {Sojasauce (salzreduziert)} dazu und schwenk alles 2 Minuten, bis es heiß ist und glänzt.", timer: 120 },
+      { icon: "serve", text: "Mit dem Grün der Frühlingszwiebeln bestreuen und servieren." }
+    ]
+  },
+  {
+    id: "pide", name: "Pide mit Spinat und Feta", origin: "Türkei", flag: "TR", time: 20, wait: 15,
+    colors: ["#E9C98E", "#F4ECDF", "#7F9E5E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Pizzateig (Kühlregal)", 1, "Packung", "fresh"], ["Babyspinat", 150, "g", "veg"], ["Feta", 150, "g", "fresh"], ["Mozzarella", 1, "Stk", "fresh"], ["Zwiebel", 0.5, "Stk", "veg"], ["Eier", 3, "Stk", "fresh"], ["Olivenöl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 220 Grad Ober-/Unterhitze vor. Lege ein Blech mit Backpapier aus." },
+      { icon: "chop", text: "Hacke {Babyspinat} grob. Schäle {Zwiebel} und hacke sie fein. Zerbrösel {Feta} und zupf {Mozzarella} klein." },
+      { icon: "pan", text: "Brate die Zwiebel in {Olivenöl} 2 Minuten glasig, gib den Spinat dazu und lass ihn 1 Minute zusammenfallen. Leicht salzen.", timer: 180 },
+      { icon: "mix", text: "Rolle {Pizzateig (Kühlregal)} aus und schneide ihn in 3 längliche Stücke. Verteile Spinat, Feta und Mozzarella darauf, lass rundum 2 cm Rand frei und klappe die Ränder schiffchenförmig nach innen, die Enden zusammendrücken." },
+      { icon: "oven", text: "Backe die Pide 10 Minuten. Dann je ein Ei von {Eier} in die Mitte schlagen und noch 4 bis 5 Minuten backen, bis das Eiweiß fest und der Teig goldbraun ist.", timer: 900 },
+      { icon: "serve", text: "In Stücke schneiden und warm servieren." }
+    ]
+  },
+  {
+    id: "fiskgratang", name: "Schwedischer Fischauflauf mit Erdäpfelpüree", origin: "Schweden", flag: "SE", time: 25, wait: 20,
+    colors: ["#F4ECDF", "#E9C98E", "#8FAE7F", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Weißfischfilet (z. B. Kabeljau)", 450, "g", "meat"], ["Mehlige Erdäpfel", 700, "g", "veg"], ["Milch", 150, "ml", "fresh"], ["Butter", 30, "g", "fresh"], ["Erbsen", 150, "g", "frozen"], ["Schlagobers", 150, "ml", "fresh"], ["Dille", 0.5, "Bund", "veg"], ["Zitrone", 0.5, "Stk", "veg"], ["Geriebener Käse", 60, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in Stücke und koche sie in Salzwasser 15 Minuten weich.", timer: 900 },
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Schneide {Weißfischfilet (z. B. Kabeljau)} in große Stücke und leg sie mit {Erbsen} in eine Auflaufform. Salzen." },
+      { icon: "mix", text: "Hacke {Dille} fein. Verrühre {Schlagobers} mit der Dille, dem Saft von {Zitrone} und einer Prise Salz und gieß es über den Fisch." },
+      { icon: "mix", text: "Gieß die Erdäpfel ab und stampfe sie mit {Milch} und {Butter} zu einem cremigen Püree." },
+      { icon: "oven", text: "Verteile das Püree über dem Fisch, streu {Geriebener Käse} darauf und backe alles 20 Minuten, bis die Oberfläche goldbraun ist und der Fisch gar.", timer: 1200 },
+      { icon: "serve", text: "5 Minuten stehen lassen und servieren." }
+    ]
+  },
+  {
+    id: "japchae", name: "Japchae – Glasnudeln mit Rind und Gemüse", origin: "Korea", flag: "KR", time: 30,
+    colors: ["#7A4E33", "#F5F1E8", "#8FAE7F", "#E39B4F"], kid: "",
+    ingredients: [
+      ["Süßkartoffel-Glasnudeln", 200, "g", "dry"], ["Rindfleisch zum Kurzbraten", 250, "g", "meat"], ["Babyspinat", 100, "g", "veg"], ["Karotten", 2, "Stk", "veg"], ["Champignons", 150, "g", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Sojasauce (salzreduziert)", 4, "EL", "pantry"], ["Brauner Zucker", 1, "EL", "pantry"], ["Sesamöl", 2, "EL", "pantry"], ["Sesam", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Süßkartoffel-Glasnudeln} nach Packung, meist 6 Minuten, bis sie weich und glasig sind. Abgießen, kalt abspülen und mit einer Schere zwei-, dreimal durchschneiden.", timer: 360 },
+      { icon: "chop", text: "Schneide {Rindfleisch zum Kurzbraten} in dünne Streifen. Schäle {Karotten} und schneide sie in feine Stifte. Schneide {Champignons} in Scheiben und {Zwiebel} in Streifen. Presse {Knoblauch}." },
+      { icon: "mix", text: "Verrühre {Sojasauce (salzreduziert)}, {Brauner Zucker}, die Hälfte von {Sesamöl} und den Knoblauch. Misch 2 EL davon unter das Fleisch." },
+      { icon: "pan", text: "Erhitze das restliche Sesamöl in einer großen Pfanne auf starker Hitze. Brate das Fleisch 2 Minuten, nimm es heraus. Brate dann Zwiebel, Karotten und Pilze 4 Minuten, bis sie weich sind.", timer: 360 },
+      { icon: "pan", text: "Gib Nudeln, {Babyspinat}, Fleisch und die restliche Sauce dazu und schwenk alles 2 Minuten, bis der Spinat zusammenfällt und die Nudeln die Sauce aufgesogen haben.", timer: 120 },
+      { icon: "serve", text: "Mit {Sesam} bestreuen und servieren. Schmeckt warm und lauwarm." }
+    ]
   }
 ];
 
@@ -1614,6 +1765,7 @@ const TAGS = {
   erbsenpasta: ["vegetarisch", "pasta", "mediterran"], tortilla: ["vegetarisch", "ei", "pfanne", "mediterran"],
   cremespinat: ["vegetarisch", "pfanne", "österreichisch", "ei"], ofenbackhuhn: ["huhn", "ofen", "österreichisch", "fingerfood"], lauchnudelauflauf: ["fleisch", "ofen", "auflauf", "österreichisch", "pasta", "rahm"], schupfnudeln: ["fleisch", "pfanne", "österreichisch"], forellemuellerin: ["fisch", "pfanne", "österreichisch"], wuerstelschlafrock: ["fleisch", "ofen", "österreichisch", "fingerfood"], thaibasilhuhn: ["huhn", "pfanne", "asiatisch", "reis"], sorrentina: ["vegetarisch", "ofen", "auflauf", "mediterran"], kofta: ["faschiert", "pfanne", "orientalisch", "fingerfood"], tomatenei: ["vegetarisch", "pfanne", "asiatisch", "reis", "ei"],
   leberkaese: ["fleisch", "pfanne", "österreichisch", "ei"], krautstrudel: ["fleisch", "ofen", "österreichisch"], knoedelmitei: ["vegetarisch", "pfanne", "österreichisch", "ei"], reisauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], kohlsprossengnocchi: ["fleisch", "pfanne", "österreichisch", "rahm"], ofensaibling: ["fisch", "ofen", "österreichisch"], fischcurry: ["fisch", "topf", "orientalisch", "reis"], gyozapfanne: ["fleisch", "pfanne", "asiatisch"], enchiladas: ["huhn", "ofen", "auflauf", "fingerfood"], moussaka: ["faschiert", "ofen", "auflauf", "mediterran"],
+  cevapcici: ["faschiert", "pfanne", "österreichisch", "fingerfood"], kohlrabigratin: ["fleisch", "ofen", "auflauf", "österreichisch", "rahm"], gebackenerkarfiol: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], wienerschnitzel: ["fleisch", "pfanne", "österreichisch"], spaetzleauflauf: ["vegetarisch", "ofen", "auflauf", "österreichisch", "rahm"], putenspiesse: ["fleisch", "pfanne", "reis", "fingerfood"], bamigoreng: ["huhn", "pfanne", "asiatisch", "pasta"], pide: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], fiskgratang: ["fisch", "ofen", "auflauf", "nordisch"], japchae: ["fleisch", "pfanne", "asiatisch", "pasta"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
