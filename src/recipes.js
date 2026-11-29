@@ -1751,6 +1751,158 @@ const RECIPES = [
       { icon: "pan", text: "Gib Nudeln, {Babyspinat}, Fleisch und die restliche Sauce dazu und schwenk alles 2 Minuten, bis der Spinat zusammenfällt und die Nudeln die Sauce aufgesogen haben.", timer: 120 },
       { icon: "serve", text: "Mit {Sesam} bestreuen und servieren. Schmeckt warm und lauwarm." }
     ]
+  },
+  {
+    id: "rahmwirsing", name: "Rahmwirsing mit Erdäpfeln und Spiegelei", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#9FB07E", "#F4ECDF", "#E9C98E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Wirsing", 1, "Stk", "veg"], ["Speckige Erdäpfel", 600, "g", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Butter", 30, "g", "fresh"], ["Glattes Mehl", 1, "EL", "pantry"], ["Gemüsebrühe", 200, "ml", "pantry"], ["Schlagobers", 100, "ml", "fresh"], ["Eier", 3, "Stk", "fresh"], ["Öl", 1, "EL", "pantry"], ["Muskatnuss", 0, "", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Speckige Erdäpfel}, halbiere große Stücke und koche sie in Salzwasser 18 Minuten weich.", timer: 1080 },
+      { icon: "chop", text: "Entferne die äußeren Blätter von {Wirsing}, schneide ihn in Viertel, den harten Strunk heraus und die Blätter in 1 cm breite Streifen. Wasche sie in einem Sieb. Schäle {Zwiebel} und hacke sie fein." },
+      { icon: "pan", text: "Lass {Butter} in einem breiten Topf auf mittlerer Hitze schmelzen und dünste die Zwiebel 3 Minuten glasig. Streu {Glattes Mehl} darüber und rühr 1 Minute um.", timer: 240 },
+      { icon: "boil", text: "Gieß {Gemüsebrühe} unter Rühren dazu, gib den Wirsing hinein und lass ihn mit Deckel 10 Minuten weich dünsten. Ab und zu umrühren.", timer: 600 },
+      { icon: "mix", text: "Rühr {Schlagobers} ein und schmeck mit Salz, Pfeffer und etwas {Muskatnuss} ab." },
+      { icon: "pan", text: "Erhitze {Öl} in einer Pfanne und brate {Eier} 3 Minuten als Spiegeleier, bis das Eiweiß fest ist.", timer: 180 },
+      { icon: "serve", text: "Rahmwirsing mit den Erdäpfeln auf die Teller geben und je ein Spiegelei darauflegen." }
+    ]
+  },
+  {
+    id: "schweinsfiletmaroni", name: "Schweinsfilet mit Maroni-Erdäpfelpüree und Bratensaft", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#7A4E33", "#F4ECDF", "#C69A6A", "#9FB07E"], kid: "",
+    ingredients: [
+      ["Schweinsfilet", 450, "g", "meat"], ["Mehlige Erdäpfel", 600, "g", "veg"], ["Maroni (gekocht, vakuumiert)", 150, "g", "dry"], ["Milch", 150, "ml", "fresh"], ["Butter", 40, "g", "fresh"], ["Rindssuppe", 150, "ml", "pantry"], ["Öl", 1, "EL", "pantry"], ["Thymian", 2, "Zweig", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in grobe Stücke und koche sie in Salzwasser 15 Minuten. Gib {Maroni (gekocht, vakuumiert)} für die letzten 5 Minuten dazu.", timer: 900 },
+      { icon: "chop", text: "Schneide {Schweinsfilet} in 3 cm dicke Medaillons und drück sie mit der Handfläche etwas flach. Salze und pfeffere sie." },
+      { icon: "pan", text: "Erhitze {Öl} in einer Pfanne auf starker Hitze. Brate die Medaillons mit {Thymian} pro Seite 3 Minuten, bis sie außen braun und innen zartrosa sind. Auf einem Teller unter Alufolie ruhen lassen.", timer: 360 },
+      { icon: "boil", text: "Gieß {Rindssuppe} in die Pfanne, kratz den Bratensatz los und lass den Saft 3 Minuten einkochen. Rühr die Hälfte von {Butter} ein.", timer: 180 },
+      { icon: "mix", text: "Gieß Erdäpfel und Maroni ab und stampfe sie mit {Milch} und der restlichen Butter zu einem cremigen Püree. Mit Salz abschmecken." },
+      { icon: "serve", text: "Medaillons auf dem Maroni-Püree anrichten und mit dem Bratensaft übergießen." }
+    ]
+  },
+  {
+    id: "roteruebenlaibchen", name: "Rote-Rüben-Laibchen mit Kren-Joghurt", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#8C3A5B", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Rote Rüben (vorgekocht)", 400, "g", "veg"], ["Mehlige Erdäpfel", 300, "g", "veg"], ["Eier", 1, "Stk", "fresh"], ["Haferflocken", 60, "g", "dry"], ["Feta", 100, "g", "fresh"], ["Öl", 4, "EL", "pantry"], ["Naturjoghurt", 200, "g", "fresh"], ["Kren (Glas)", 1, "TL", "pantry"], ["Vogerlsalat", 80, "g", "veg"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schäle {Mehlige Erdäpfel} und reibe sie grob. Drück sie in einem sauberen Geschirrtuch fest aus. Reibe {Rote Rüben (vorgekocht)} grob und drück sie ebenfalls leicht aus. Am besten Handschuhe tragen, Rote Rüben färben stark." },
+      { icon: "mix", text: "Mische Erdäpfel, Rote Rüben, {Eier}, {Haferflocken}, zerbröselten {Feta} und 1 TL Salz. 10 Minuten ziehen lassen, damit die Flocken binden.", timer: 600 },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf mittlerer Hitze. Setze pro Laibchen 2 EL Masse hinein, drück sie flach und brate sie pro Seite 4 Minuten, bis sie knusprig sind.", timer: 480 },
+      { icon: "mix", text: "Verrühre {Naturjoghurt} mit {Kren (Glas)} und einer Prise Salz." },
+      { icon: "serve", text: "Laibchen mit dem Kren-Joghurt und {Vogerlsalat} servieren." }
+    ]
+  },
+  {
+    id: "risipisi", name: "Risipisi mit Schinken und Parmesan", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#E9C98E", "#F4ECDF", "#7F9E5E", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Risottoreis oder Rundkornreis", 250, "g", "dry"], ["Erbsen", 250, "g", "frozen"], ["Kochschinken", 150, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Gemüsebrühe", 800, "ml", "pantry"], ["Butter", 30, "g", "fresh"], ["Parmesan", 50, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Schneide {Kochschinken} in kleine Würfel. Erhitze {Gemüsebrühe} in einem kleinen Topf." },
+      { icon: "pan", text: "Lass die Hälfte von {Butter} in einem breiten Topf auf mittlerer Hitze schmelzen. Dünste die Zwiebel 3 Minuten glasig, gib {Risottoreis oder Rundkornreis} dazu und rühr 1 Minute, bis die Körner glänzen.", timer: 240 },
+      { icon: "boil", text: "Gieß einen Schöpfer heiße Brühe dazu und rühr, bis sie fast aufgesogen ist. So weitermachen, immer einen Schöpfer nach dem anderen, etwa 16 Minuten, bis der Reis cremig und fast weich ist.", timer: 960 },
+      { icon: "boil", text: "Rühr {Erbsen} und den Schinken ein und lass alles noch 3 Minuten köcheln, bis die Erbsen heiß sind.", timer: 180 },
+      { icon: "mix", text: "Nimm den Topf vom Herd. Reibe {Parmesan} dazu, rühr die restliche Butter unter und schmeck mit Salz und Pfeffer ab." },
+      { icon: "serve", text: "Kurz ziehen lassen und in tiefen Tellern servieren." }
+    ]
+  },
+  {
+    id: "topfennudeln", name: "Topfennudeln mit Speck und Schnittlauch", origin: "Österreich", flag: "AT", time: 20,
+    colors: ["#F4ECDF", "#E9C98E", "#C8743F", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Bandnudeln", 300, "g", "dry"], ["Topfen (20 %)", 250, "g", "fresh"], ["Speckwürfel", 100, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Butter", 20, "g", "fresh"], ["Sauerrahm", 100, "g", "fresh"], ["Schnittlauch", 1, "Bund", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Bandnudeln} in reichlich Salzwasser nach Packung, etwa 8 Minuten. Heb vor dem Abgießen eine Tasse Nudelwasser auf.", timer: 480 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Schneide {Schnittlauch} in feine Röllchen." },
+      { icon: "pan", text: "Brate {Speckwürfel} in einer großen Pfanne auf mittlerer Hitze 4 Minuten, bis sie knusprig sind. Gib Zwiebel und {Butter} dazu und brate 2 Minuten weiter.", timer: 360 },
+      { icon: "mix", text: "Verrühre {Topfen (20 %)} mit {Sauerrahm}, 4 EL Nudelwasser und Pfeffer zu einer glatten Creme." },
+      { icon: "pan", text: "Gib die Nudeln in die Pfanne und schwenk sie mit dem Speck. Nimm die Pfanne vom Herd und rühr die Topfencreme unter. Ist es zu dick, noch etwas Nudelwasser dazu.", timer: 60 },
+      { icon: "serve", text: "Mit viel Schnittlauch bestreuen und sofort servieren." }
+    ]
+  },
+  {
+    id: "schwammerlgulasch", name: "Schwammerlgulasch mit Serviettenknödel", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#8C5A3C", "#F4ECDF", "#E9C98E", "#9FB07E"], kid: "",
+    ingredients: [
+      ["Champignons und Kräuterseitlinge", 600, "g", "veg"], ["Zwiebeln", 2, "Stk", "veg"], ["Paprikapulver edelsüß", 1, "EL", "pantry"], ["Tomatenmark", 1, "EL", "pantry"], ["Gemüsebrühe", 250, "ml", "pantry"], ["Sauerrahm", 125, "g", "fresh"], ["Öl", 2, "EL", "pantry"], ["Serviettenknödel (fertig)", 1, "Packung", "fresh"], ["Petersilie", 0.5, "Bund", "veg"]
+    ],
+    steps: [
+      { icon: "chop", text: "Putze {Champignons und Kräuterseitlinge} mit Küchenpapier und schneide sie in mundgerechte Stücke. Schäle {Zwiebeln} und schneide sie in feine Würfel." },
+      { icon: "pan", text: "Erhitze {Öl} in einem breiten Topf auf mittlerer Hitze und brate die Zwiebeln 5 Minuten, bis sie goldgelb sind.", timer: 300 },
+      { icon: "pan", text: "Gib die Pilze dazu und brate sie auf starker Hitze 5 Minuten, bis sie Farbe bekommen und kein Wasser mehr im Topf steht.", timer: 300 },
+      { icon: "boil", text: "Rühr {Tomatenmark} und {Paprikapulver edelsüß} kurz ein, gieß sofort {Gemüsebrühe} dazu, damit das Paprikapulver nicht bitter wird. 8 Minuten köcheln lassen.", timer: 480 },
+      { icon: "boil", text: "Wärme {Serviettenknödel (fertig)} nach Packungsangabe auf, meist in Scheiben in einer Pfanne oder im Dampf.", timer: 300 },
+      { icon: "mix", text: "Rühr {Sauerrahm} unter das Gulasch und schmeck mit Salz ab. Nicht mehr kochen lassen." },
+      { icon: "serve", text: "Hacke {Petersilie} fein. Gulasch mit den Knödelscheiben anrichten und mit Petersilie bestreuen." }
+    ]
+  },
+  {
+    id: "pastanorma", name: "Pasta alla Norma mit Melanzani", origin: "Italien", flag: "IT", time: 30,
+    colors: ["#5E3A5A", "#F4ECDF", "#C9503A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Melanzani", 2, "Stk", "veg"], ["Penne", 320, "g", "dry"], ["Passierte Paradeiser", 500, "g", "dry"], ["Knoblauch", 2, "Zehe", "veg"], ["Olivenöl", 5, "EL", "pantry"], ["Basilikum", 0.5, "Bund", "veg"], ["Mozzarella oder Ricotta salata", 125, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Melanzani} in 2 cm große Würfel, salze sie und lass sie 10 Minuten in einem Sieb ziehen. Dann mit Küchenpapier trocken tupfen.", timer: 600 },
+      { icon: "pan", text: "Erhitze 4 EL von {Olivenöl} in einer großen Pfanne auf mittlerer bis starker Hitze. Brate die Melanzani 8 bis 10 Minuten unter Wenden, bis sie rundum goldbraun und weich sind.", timer: 600 },
+      { icon: "boil", text: "Koche {Penne} in reichlich Salzwasser nach Packung, etwa 10 Minuten.", timer: 600 },
+      { icon: "boil", text: "Schieb die Melanzani an den Rand, gib das restliche Öl dazu, presse {Knoblauch} hinein und brate ihn 30 Sekunden. Gieß {Passierte Paradeiser} dazu und lass die Sauce 8 Minuten köcheln. Salzen.", timer: 480 },
+      { icon: "mix", text: "Gib die abgetropften Nudeln in die Sauce, zupf {Basilikum} darüber und schwenk alles gut durch." },
+      { icon: "serve", text: "Auf Teller verteilen und {Mozzarella oder Ricotta salata} klein gezupft oder gerieben darüber geben." }
+    ]
+  },
+  {
+    id: "saagpaneer", name: "Milder Spinat mit Paneer (Saag Paneer)", origin: "Indien", flag: "IN", time: 25,
+    colors: ["#7F9E5E", "#F5F1E8", "#E9C98E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Basmatireis", 250, "g", "dry"], ["Paneer oder Halloumi", 250, "g", "fresh"], ["Blattspinat (TK)", 450, "g", "frozen"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Ingwer", 2, "cm", "veg"], ["Garam Masala", 1, "TL", "pantry"], ["Schlagobers", 100, "ml", "fresh"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Basmatireis} nach Packung, etwa 12 Minuten.", timer: 720 },
+      { icon: "chop", text: "Schneide {Paneer oder Halloumi} in 2 cm große Würfel. Schäle {Zwiebel} und hacke sie fein. Presse {Knoblauch}. Schäle {Ingwer} mit einem Teelöffel und reibe ihn fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einem breiten Topf auf mittlerer bis starker Hitze. Brate die Käsewürfel 4 Minuten rundum goldbraun und nimm sie heraus.", timer: 240 },
+      { icon: "pan", text: "Brate die Zwiebel im selben Topf 4 Minuten weich. Gib Knoblauch, Ingwer und {Garam Masala} dazu und brate sie 1 Minute, bis es duftet.", timer: 300 },
+      { icon: "boil", text: "Gib {Blattspinat (TK)} und 100 ml Wasser dazu und lass ihn mit Deckel 8 Minuten auftauen und heiß werden.", timer: 480 },
+      { icon: "mix", text: "Rühr {Schlagobers} ein, püriere den Spinat mit dem Stabmixer grob und schmeck mit Salz ab. Die Käsewürfel unterheben." },
+      { icon: "serve", text: "Mit dem Reis servieren." }
+    ]
+  },
+  {
+    id: "yakisoba", name: "Yakisoba – gebratene Nudeln mit Huhn und Kraut", origin: "Japan", flag: "JP", time: 25,
+    colors: ["#C8743F", "#F5F1E8", "#9FB07E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Udon- oder Mie-Nudeln", 400, "g", "dry"], ["Hühnerbrust", 300, "g", "meat"], ["Weißkraut", 200, "g", "veg"], ["Karotten", 2, "Stk", "veg"], ["Frühlingszwiebeln", 2, "Stk", "veg"], ["Worcestersauce", 2, "EL", "pantry"], ["Ketchup", 2, "EL", "pantry"], ["Sojasauce (salzreduziert)", 2, "EL", "pantry"], ["Honig", 1, "TL", "pantry"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Bereite {Udon- oder Mie-Nudeln} nach Packung zu, abgießen und kurz kalt abspülen.", timer: 240 },
+      { icon: "chop", text: "Schneide {Hühnerbrust} in dünne Streifen, {Weißkraut} in feine Streifen und geschälte {Karotten} in dünne Stifte. Schneide {Frühlingszwiebeln} in Ringe." },
+      { icon: "mix", text: "Verrühre {Worcestersauce}, {Ketchup}, {Sojasauce (salzreduziert)} und {Honig} in einer Tasse." },
+      { icon: "pan", text: "Erhitze {Öl} in einem Wok oder einer großen Pfanne auf starker Hitze. Brate das Huhn 4 Minuten, bis es nicht mehr rosa ist. Gib Kraut und Karotten dazu und brate sie 4 Minuten, bis sie weich, aber noch bissfest sind.", timer: 480 },
+      { icon: "pan", text: "Gib Nudeln und Sauce dazu und schwenk alles 2 Minuten, bis die Nudeln heiß sind und gleichmäßig braun glänzen.", timer: 120 },
+      { icon: "serve", text: "Mit Frühlingszwiebeln bestreuen und servieren." }
+    ]
+  },
+  {
+    id: "mujaddara", name: "Mujaddara – Linsenreis mit Röstzwiebeln und Joghurt", origin: "Libanon", flag: "LB", time: 30,
+    colors: ["#8C5A3C", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Braune Tellerlinsen", 150, "g", "dry"], ["Basmatireis", 150, "g", "dry"], ["Zwiebeln", 3, "Stk", "veg"], ["Olivenöl", 5, "EL", "pantry"], ["Kreuzkümmel", 1, "TL", "pantry"], ["Zimt", 0.25, "TL", "pantry"], ["Naturjoghurt", 250, "g", "fresh"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Spül {Braune Tellerlinsen} in einem Sieb ab und koche sie in 600 ml Wasser 12 Minuten, bis sie fast weich sind. Nicht abgießen.", timer: 720 },
+      { icon: "chop", text: "Schäle {Zwiebeln} und schneide sie in hauchdünne Ringe." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einer großen Pfanne auf mittlerer Hitze. Brate die Zwiebeln 15 Minuten unter Rühren, bis sie tief goldbraun und knusprig sind. Leicht salzen.", timer: 900 },
+      { icon: "boil", text: "Spül {Basmatireis} ab und gib ihn mit {Kreuzkümmel}, {Zimt}, 1 TL Salz und einem Drittel der Zwiebeln zu den Linsen. Gieß Wasser nach, bis alles 1 cm bedeckt ist. Mit Deckel auf kleiner Flamme 12 Minuten garen, bis Reis und Linsen weich sind.", timer: 720 },
+      { icon: "chop", text: "Reibe {Gurke} grob und mische sie mit {Naturjoghurt} und einer Prise Salz." },
+      { icon: "serve", text: "Linsenreis mit einer Gabel auflockern, auf Teller geben, die restlichen Röstzwiebeln obendrauf und den Gurkenjoghurt dazu servieren." }
+    ]
   }
 ];
 
@@ -1766,6 +1918,7 @@ const TAGS = {
   cremespinat: ["vegetarisch", "pfanne", "österreichisch", "ei"], ofenbackhuhn: ["huhn", "ofen", "österreichisch", "fingerfood"], lauchnudelauflauf: ["fleisch", "ofen", "auflauf", "österreichisch", "pasta", "rahm"], schupfnudeln: ["fleisch", "pfanne", "österreichisch"], forellemuellerin: ["fisch", "pfanne", "österreichisch"], wuerstelschlafrock: ["fleisch", "ofen", "österreichisch", "fingerfood"], thaibasilhuhn: ["huhn", "pfanne", "asiatisch", "reis"], sorrentina: ["vegetarisch", "ofen", "auflauf", "mediterran"], kofta: ["faschiert", "pfanne", "orientalisch", "fingerfood"], tomatenei: ["vegetarisch", "pfanne", "asiatisch", "reis", "ei"],
   leberkaese: ["fleisch", "pfanne", "österreichisch", "ei"], krautstrudel: ["fleisch", "ofen", "österreichisch"], knoedelmitei: ["vegetarisch", "pfanne", "österreichisch", "ei"], reisauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], kohlsprossengnocchi: ["fleisch", "pfanne", "österreichisch", "rahm"], ofensaibling: ["fisch", "ofen", "österreichisch"], fischcurry: ["fisch", "topf", "orientalisch", "reis"], gyozapfanne: ["fleisch", "pfanne", "asiatisch"], enchiladas: ["huhn", "ofen", "auflauf", "fingerfood"], moussaka: ["faschiert", "ofen", "auflauf", "mediterran"],
   cevapcici: ["faschiert", "pfanne", "österreichisch", "fingerfood"], kohlrabigratin: ["fleisch", "ofen", "auflauf", "österreichisch", "rahm"], gebackenerkarfiol: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], wienerschnitzel: ["fleisch", "pfanne", "österreichisch"], spaetzleauflauf: ["vegetarisch", "ofen", "auflauf", "österreichisch", "rahm"], putenspiesse: ["fleisch", "pfanne", "reis", "fingerfood"], bamigoreng: ["huhn", "pfanne", "asiatisch", "pasta"], pide: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], fiskgratang: ["fisch", "ofen", "auflauf", "nordisch"], japchae: ["fleisch", "pfanne", "asiatisch", "pasta"],
+  rahmwirsing: ["vegetarisch", "topf", "österreichisch", "rahm", "ei"], schweinsfiletmaroni: ["fleisch", "pfanne", "österreichisch"], roteruebenlaibchen: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], risipisi: ["fleisch", "topf", "österreichisch", "reis", "onepot"], topfennudeln: ["fleisch", "pasta", "österreichisch", "pfanne"], schwammerlgulasch: ["vegetarisch", "topf", "österreichisch", "rahm"], pastanorma: ["vegetarisch", "pasta", "mediterran"], saagpaneer: ["vegetarisch", "topf", "orientalisch", "reis"], yakisoba: ["huhn", "pfanne", "asiatisch", "pasta"], mujaddara: ["vegetarisch", "topf", "orientalisch", "reis"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
