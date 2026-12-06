@@ -1903,6 +1903,156 @@ const RECIPES = [
       { icon: "chop", text: "Reibe {Gurke} grob und mische sie mit {Naturjoghurt} und einer Prise Salz." },
       { icon: "serve", text: "Linsenreis mit einer Gabel auflockern, auf Teller geben, die restlichen Röstzwiebeln obendrauf und den Gurkenjoghurt dazu servieren." }
     ]
+  },
+  {
+    id: "cordonbleuhuhn", name: "Cordon bleu vom Huhn aus dem Ofen mit Reis", origin: "Österreich", flag: "AT", time: 30, wait: 25,
+    colors: ["#D9A066", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Hühnerbrust", 3, "Stk", "meat"], ["Kochschinken", 3, "Scheibe", "meat"], ["Bergkäse in Scheiben", 3, "Scheibe", "fresh"], ["Eier", 2, "Stk", "fresh"], ["Glattes Mehl", 4, "EL", "pantry"], ["Semmelbrösel", 120, "g", "bread"], ["Öl", 3, "EL", "pantry"], ["Langkornreis", 200, "g", "dry"], ["Zitrone", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Umluft vor und lege ein Blech mit Backpapier aus." },
+      { icon: "chop", text: "Schneide jede {Hühnerbrust} seitlich tief ein, aber nicht ganz durch, sodass eine Tasche entsteht. Klapp sie auf, leg sie zwischen Frischhaltefolie und klopf sie 1 cm dünn. Salzen." },
+      { icon: "mix", text: "Leg auf jede Hälfte eine Scheibe von {Kochschinken} und {Bergkäse in Scheiben}, klapp das Fleisch zu und drück die Ränder fest. Wende es in {Glattes Mehl}, dann in verquirlten {Eier} und zuletzt in {Semmelbrösel}." },
+      { icon: "oven", text: "Leg die Cordon bleus aufs Blech, beträufle sie mit {Öl} und backe sie 25 Minuten, bis die Panier goldbraun ist und kein rosa Fleischsaft mehr austritt. Nach 15 Minuten einmal wenden.", timer: 1500 },
+      { icon: "rice", text: "Koche in der Zwischenzeit {Langkornreis} nach Packung in Salzwasser, etwa 12 Minuten.", timer: 720 },
+      { icon: "serve", text: "Schneide {Zitrone} in Spalten und serviere die Cordon bleus mit Reis und Zitrone. Dazu passt grüner Salat." }
+    ]
+  },
+  {
+    id: "tortelliniauflauf", name: "Tortellini-Auflauf mit Schinkenrahm", origin: "Österreich", flag: "AT", time: 15, wait: 20,
+    colors: ["#E9C98E", "#F4ECDF", "#D99C8A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Tortellini mit Käsefülle (Kühlregal)", 500, "g", "fresh"], ["Kochschinken", 150, "g", "meat"], ["Erbsen", 150, "g", "frozen"], ["Schlagobers", 250, "ml", "fresh"], ["Milch", 100, "ml", "fresh"], ["Parmesan", 30, "g", "fresh"], ["Mozzarella", 1, "Stk", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor." },
+      { icon: "boil", text: "Koche {Tortellini mit Käsefülle (Kühlregal)} in Salzwasser 2 Minuten kürzer als auf der Packung steht. Gib {Erbsen} für die letzte Minute dazu und gieß alles ab.", timer: 120 },
+      { icon: "chop", text: "Schneide {Kochschinken} in kleine Streifen." },
+      { icon: "mix", text: "Verrühre {Schlagobers} und {Milch} mit geriebenem {Parmesan}, Salz und Pfeffer. Mische Tortellini, Erbsen und Schinken in einer Auflaufform und gieß die Sauce darüber." },
+      { icon: "oven", text: "Zupf {Mozzarella} in Stücke, verteile ihn darauf und backe den Auflauf 18 bis 20 Minuten, bis die Sauce blubbert und der Käse goldbraun ist.", timer: 1200 },
+      { icon: "serve", text: "Kurz ruhen lassen und mit einem großen Löffel portionieren." }
+    ]
+  },
+  {
+    id: "gefuellteofenerdaepfel", name: "Gefüllte Ofenerdäpfel mit Schinken und Sauerrahm", origin: "Österreich", flag: "AT", time: 15, wait: 50,
+    colors: ["#C69A6A", "#F4ECDF", "#9FB07E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Große mehlige Erdäpfel", 4, "Stk", "veg"], ["Kochschinken", 120, "g", "meat"], ["Geriebener Käse", 100, "g", "fresh"], ["Sauerrahm", 250, "g", "fresh"], ["Schnittlauch", 1, "Bund", "veg"], ["Butter", 20, "g", "fresh"], ["Olivenöl", 1, "EL", "pantry"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Schrubbe {Große mehlige Erdäpfel}, stich sie mehrmals mit einer Gabel ein, reibe sie mit {Olivenöl} und Salz ein und leg sie auf ein Blech." },
+      { icon: "oven", text: "Backe die Erdäpfel 45 Minuten, bis sie sich beim Einstechen ganz weich anfühlen.", timer: 2700 },
+      { icon: "chop", text: "Schneide {Kochschinken} in kleine Würfel. Schneide {Schnittlauch} in Röllchen. Rühre die Hälfte davon unter {Sauerrahm} und salze ihn." },
+      { icon: "mix", text: "Schneide die Erdäpfel der Länge nach halb, löffle das Innere heraus und lass einen 1 cm Rand. Zerdrück das Innere mit {Butter}, Schinken und der Hälfte von {Geriebener Käse}. Salzen und pfeffern." },
+      { icon: "oven", text: "Fülle die Masse zurück in die Schalen, streu den restlichen Käse darauf und backe sie noch 8 bis 10 Minuten, bis der Käse goldbraun ist.", timer: 600 },
+      { icon: "serve", text: "Schneide {Gurke} in Stifte. Erdäpfel mit Schnittlauch-Sauerrahm, restlichem Schnittlauch und den Gurken servieren." }
+    ]
+  },
+  {
+    id: "wuerstelblech", name: "Würstel-Erdäpfel-Blech mit Zwiebeln und Karotten", origin: "Österreich", flag: "AT", time: 15, wait: 35,
+    colors: ["#C8743F", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Speckige Erdäpfel", 700, "g", "veg"], ["Karotten", 3, "Stk", "veg"], ["Rote Zwiebeln", 2, "Stk", "veg"], ["Frankfurter Würstel", 6, "Stk", "meat"], ["Olivenöl", 3, "EL", "pantry"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Rosmarin", 2, "Zweig", "veg"], ["Senf", 2, "EL", "pantry"], ["Sauerrahm", 125, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 210 Grad Ober-/Unterhitze vor und lege ein großes Blech mit Backpapier aus." },
+      { icon: "chop", text: "Wasche {Speckige Erdäpfel} und schneide sie mit Schale in Spalten. Schäle {Karotten} und schneide sie schräg in 2 cm Stücke. Schäle {Rote Zwiebeln} und schneide sie in Achtel." },
+      { icon: "mix", text: "Mische alles auf dem Blech mit {Olivenöl}, {Paprikapulver edelsüß}, den Nadeln von {Rosmarin} und 1 TL Salz und verteil es in einer Lage." },
+      { icon: "oven", text: "Backe das Gemüse 25 Minuten, bis die Erdäpfel an den Rändern goldbraun werden.", timer: 1500 },
+      { icon: "chop", text: "Schneide {Frankfurter Würstel} schräg in 3 cm Stücke, leg sie aufs Blech und backe alles noch 10 Minuten, bis die Würstel leicht aufplatzen.", timer: 600 },
+      { icon: "mix", text: "Verrühre {Senf} mit {Sauerrahm} zu einem Dip." },
+      { icon: "serve", text: "Direkt vom Blech mit dem Senf-Dip servieren." }
+    ]
+  },
+  {
+    id: "polentaschnitten", name: "Knusprige Polentaschnitten mit Paradeisersauce", origin: "Österreich", flag: "AT", time: 25, wait: 20,
+    colors: ["#E9C98E", "#F4ECDF", "#C9503A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Polentagrieß (Instant)", 200, "g", "dry"], ["Gemüsebrühe", 800, "ml", "pantry"], ["Parmesan", 50, "g", "fresh"], ["Butter", 30, "g", "fresh"], ["Passierte Paradeiser", 500, "g", "dry"], ["Knoblauch", 1, "Zehe", "veg"], ["Olivenöl", 3, "EL", "pantry"], ["Basilikum", 0.5, "Bund", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Bring {Gemüsebrühe} in einem Topf zum Kochen. Lass {Polentagrieß (Instant)} unter ständigem Rühren mit dem Schneebesen einrieseln und koch ihn nach Packung, meist 5 Minuten, bis er dick ist.", timer: 300 },
+      { icon: "mix", text: "Rühr {Butter} und geriebenen {Parmesan} ein. Streich die Polenta 2 cm dick in eine mit Backpapier ausgelegte Form und lass sie 20 Minuten fest werden.", timer: 1200 },
+      { icon: "boil", text: "Erhitze 1 EL von {Olivenöl} in einem kleinen Topf, presse {Knoblauch} hinein und gieß {Passierte Paradeiser} dazu. Salzen und 10 Minuten köcheln lassen.", timer: 600 },
+      { icon: "chop", text: "Stürze die Polenta auf ein Brett und schneide sie in Rechtecke von etwa 4 x 8 cm." },
+      { icon: "pan", text: "Erhitze das restliche Öl in einer beschichteten Pfanne auf mittlerer bis starker Hitze. Brate die Schnitten pro Seite 4 Minuten, bis sie goldbraun und knusprig sind.", timer: 480 },
+      { icon: "serve", text: "Schnitten mit der Paradeisersauce anrichten und mit Blättern von {Basilikum} bestreuen." }
+    ]
+  },
+  {
+    id: "lachslaibchen", name: "Lachs-Erdäpfel-Laibchen mit Dill-Joghurt", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E39B4F", "#F4ECDF", "#8FAE7F", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Lachsfilet ohne Haut", 300, "g", "meat"], ["Mehlige Erdäpfel", 500, "g", "veg"], ["Eier", 1, "Stk", "fresh"], ["Semmelbrösel", 60, "g", "bread"], ["Dille", 1, "Bund", "veg"], ["Zitrone", 1, "Stk", "veg"], ["Naturjoghurt", 200, "g", "fresh"], ["Öl", 3, "EL", "pantry"], ["Gemischter Salat", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in Stücke und koche sie in Salzwasser 15 Minuten weich. Abgießen, zerstampfen und etwas abkühlen lassen.", timer: 900 },
+      { icon: "chop", text: "Prüfe {Lachsfilet ohne Haut} mit den Fingern auf Gräten und schneide ihn in sehr kleine Würfel von etwa 5 mm. Hacke {Dille} fein." },
+      { icon: "mix", text: "Mische Erdäpfel, Lachs, {Eier}, {Semmelbrösel}, die Hälfte der Dille, abgeriebene Schale von {Zitrone} und 1 TL Salz. Forme 10 Laibchen." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf mittlerer Hitze. Brate die Laibchen pro Seite 4 Minuten, bis sie goldbraun und innen heiß sind.", timer: 480 },
+      { icon: "mix", text: "Verrühre {Naturjoghurt} mit der restlichen Dille, einem Spritzer Zitronensaft und Salz." },
+      { icon: "serve", text: "Laibchen mit Dill-Joghurt und {Gemischter Salat} servieren." }
+    ]
+  },
+  {
+    id: "sushibowl", name: "Sushi-Bowl mit Lachs, Gurke und Avocado", origin: "Japan", flag: "JP", time: 25,
+    colors: ["#E39B4F", "#F5F1E8", "#8FAE7F", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Sushireis", 250, "g", "dry"], ["Reisessig", 3, "EL", "pantry"], ["Zucker", 1, "TL", "pantry"], ["Lachsfilet ohne Haut", 350, "g", "meat"], ["Sojasauce (salzreduziert)", 3, "EL", "pantry"], ["Gurke", 1, "Stk", "veg"], ["Avocado", 1, "Stk", "veg"], ["Karotten", 2, "Stk", "veg"], ["Edamame (TK)", 150, "g", "frozen"], ["Sesam", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Wasch {Sushireis} in einem Sieb, bis das Wasser klar ist. Koch ihn mit 330 ml Wasser auf und lass ihn mit Deckel auf kleinster Flamme 15 Minuten quellen.", timer: 900 },
+      { icon: "mix", text: "Verrühre {Reisessig} mit {Zucker} und einer Prise Salz und misch es unter den warmen Reis." },
+      { icon: "pan", text: "Schneide {Lachsfilet ohne Haut} in 2 cm große Würfel und brate ihn in einer Pfanne mit 1 EL von {Sojasauce (salzreduziert)} auf mittlerer Hitze 4 Minuten, bis er innen nicht mehr glasig ist.", timer: 240 },
+      { icon: "boil", text: "Koche {Edamame (TK)} 4 Minuten in Salzwasser und gieß sie ab.", timer: 240 },
+      { icon: "chop", text: "Schneide {Gurke} in Würfel, {Avocado} in Spalten und reibe geschälte {Karotten} grob." },
+      { icon: "serve", text: "Verteile den Reis auf Schüsseln, leg Lachs, Gemüse und Edamame darauf, träufle die restliche Sojasauce darüber und streu {Sesam} darauf." }
+    ]
+  },
+  {
+    id: "ratatouillecouscous", name: "Ratatouille mit Zucchini und Melanzani auf Couscous", origin: "Frankreich", flag: "FR", time: 30,
+    colors: ["#C9503A", "#F4ECDF", "#7F9E5E", "#5E3A5A"], kid: "",
+    ingredients: [
+      ["Zucchini", 2, "Stk", "veg"], ["Melanzani", 1, "Stk", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Gehackte Paradeiser (Dose)", 1, "Dose", "dry"], ["Olivenöl", 3, "EL", "pantry"], ["Kräuter der Provence", 1, "TL", "pantry"], ["Couscous", 200, "g", "dry"], ["Feta", 100, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Zucchini} und {Melanzani} in 2 cm große Würfel. Schäle {Zwiebel} und schneide sie in Würfel. Presse {Knoblauch}." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einem breiten Topf auf mittlerer bis starker Hitze. Brate die Melanzani 5 Minuten, bis sie Farbe bekommen. Gib Zwiebel und Zucchini dazu und brate weitere 4 Minuten.", timer: 540 },
+      { icon: "boil", text: "Gib Knoblauch, {Kräuter der Provence} und {Gehackte Paradeiser (Dose)} dazu, salze und lass alles mit halb geschlossenem Deckel 12 Minuten schmoren, bis das Gemüse weich ist.", timer: 720 },
+      { icon: "boil", text: "Bring 250 ml Wasser mit einer Prise Salz zum Kochen, gieß es über {Couscous}, deck ab und lass ihn 5 Minuten quellen. Dann mit einer Gabel auflockern.", timer: 300 },
+      { icon: "serve", text: "Couscous auf Teller geben, Ratatouille darüber und zerbröselten {Feta} darüber streuen." }
+    ]
+  },
+  {
+    id: "paellahuhn", name: "Paella mit Huhn und Erbsen", origin: "Spanien", flag: "ES", time: 30,
+    colors: ["#E9B44C", "#F4ECDF", "#7F9E5E", "#C9503A"], kid: "",
+    ingredients: [
+      ["Hühneroberkeulen ohne Haut", 400, "g", "meat"], ["Paella- oder Risottoreis", 250, "g", "dry"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Kurkuma", 0.5, "TL", "pantry"], ["Gehackte Paradeiser (Dose)", 0.5, "Dose", "dry"], ["Hühnersuppe oder Gemüsebrühe", 750, "ml", "pantry"], ["Erbsen", 150, "g", "frozen"], ["Olivenöl", 3, "EL", "pantry"], ["Zitrone", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Hühneroberkeulen ohne Haut} in 3 cm große Stücke und salze sie. Schäle {Zwiebel} und hacke sie fein. Presse {Knoblauch}." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einer großen, breiten Pfanne auf starker Hitze. Brate das Huhn 5 Minuten rundum goldbraun.", timer: 300 },
+      { icon: "pan", text: "Gib Zwiebel und Knoblauch dazu und brate sie 2 Minuten. Rühr {Paprikapulver edelsüß}, {Kurkuma} und {Paella- oder Risottoreis} ein, bis die Körner glänzen.", timer: 180 },
+      { icon: "boil", text: "Gieß {Gehackte Paradeiser (Dose)} und {Hühnersuppe oder Gemüsebrühe} dazu, salze und verteil den Reis gleichmäßig. Ab jetzt nicht mehr umrühren. 18 Minuten auf mittlerer bis kleiner Hitze köcheln lassen, bis der Reis die Flüssigkeit fast aufgenommen hat.", timer: 1080 },
+      { icon: "boil", text: "Streu {Erbsen} darüber, deck die Pfanne mit Deckel oder Alufolie ab und lass sie noch 5 Minuten ziehen, bis der Reis weich ist.", timer: 300 },
+      { icon: "serve", text: "Mit Spalten von {Zitrone} direkt aus der Pfanne servieren." }
+    ]
+  },
+  {
+    id: "saltimbocca", name: "Saltimbocca vom Huhn mit Rosmarinerdäpfeln", origin: "Italien", flag: "IT", time: 30,
+    colors: ["#C69A6A", "#F4ECDF", "#7F9E5E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Hühnerschnitzel", 450, "g", "meat"], ["Rohschinken", 6, "Scheibe", "meat"], ["Salbeiblätter", 6, "Stk", "veg"], ["Kleine Erdäpfel (Drillinge)", 700, "g", "veg"], ["Rosmarin", 2, "Zweig", "veg"], ["Olivenöl", 3, "EL", "pantry"], ["Butter", 20, "g", "fresh"], ["Hühnersuppe oder Gemüsebrühe", 100, "ml", "pantry"], ["Glattes Mehl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Kleine Erdäpfel (Drillinge)} mit Schale in Salzwasser 15 Minuten, bis sie fast weich sind. Abgießen und halbieren.", timer: 900 },
+      { icon: "pan", text: "Brate die Erdäpfel in einer Pfanne mit 2 EL von {Olivenöl} und den Nadeln von {Rosmarin} auf mittlerer Hitze 10 Minuten goldbraun. Salzen.", timer: 600 },
+      { icon: "chop", text: "Klopf {Hühnerschnitzel} zwischen Folie 5 mm dünn. Leg auf jedes ein Blatt von {Salbeiblätter} und eine Scheibe {Rohschinken} und steck sie mit einem Zahnstocher fest. Bestäube die Unterseite dünn mit {Glattes Mehl}." },
+      { icon: "pan", text: "Erhitze das restliche Öl in einer zweiten Pfanne auf mittlerer bis starker Hitze. Brate die Schnitzel zuerst mit der Schinkenseite 2 Minuten, dann umdrehen und noch 2 Minuten, bis sie durch sind. Herausnehmen.", timer: 240 },
+      { icon: "boil", text: "Gieß {Hühnersuppe oder Gemüsebrühe} in die Pfanne, lass sie 1 Minute einkochen und rühr {Butter} ein.", timer: 60 },
+      { icon: "serve", text: "Zahnstocher entfernen. Saltimbocca mit der Sauce und den Rosmarinerdäpfeln servieren." }
+    ]
   }
 ];
 
@@ -1919,6 +2069,7 @@ const TAGS = {
   leberkaese: ["fleisch", "pfanne", "österreichisch", "ei"], krautstrudel: ["fleisch", "ofen", "österreichisch"], knoedelmitei: ["vegetarisch", "pfanne", "österreichisch", "ei"], reisauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], kohlsprossengnocchi: ["fleisch", "pfanne", "österreichisch", "rahm"], ofensaibling: ["fisch", "ofen", "österreichisch"], fischcurry: ["fisch", "topf", "orientalisch", "reis"], gyozapfanne: ["fleisch", "pfanne", "asiatisch"], enchiladas: ["huhn", "ofen", "auflauf", "fingerfood"], moussaka: ["faschiert", "ofen", "auflauf", "mediterran"],
   cevapcici: ["faschiert", "pfanne", "österreichisch", "fingerfood"], kohlrabigratin: ["fleisch", "ofen", "auflauf", "österreichisch", "rahm"], gebackenerkarfiol: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], wienerschnitzel: ["fleisch", "pfanne", "österreichisch"], spaetzleauflauf: ["vegetarisch", "ofen", "auflauf", "österreichisch", "rahm"], putenspiesse: ["fleisch", "pfanne", "reis", "fingerfood"], bamigoreng: ["huhn", "pfanne", "asiatisch", "pasta"], pide: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], fiskgratang: ["fisch", "ofen", "auflauf", "nordisch"], japchae: ["fleisch", "pfanne", "asiatisch", "pasta"],
   rahmwirsing: ["vegetarisch", "topf", "österreichisch", "rahm", "ei"], schweinsfiletmaroni: ["fleisch", "pfanne", "österreichisch"], roteruebenlaibchen: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], risipisi: ["fleisch", "topf", "österreichisch", "reis", "onepot"], topfennudeln: ["fleisch", "pasta", "österreichisch", "pfanne"], schwammerlgulasch: ["vegetarisch", "topf", "österreichisch", "rahm"], pastanorma: ["vegetarisch", "pasta", "mediterran"], saagpaneer: ["vegetarisch", "topf", "orientalisch", "reis"], yakisoba: ["huhn", "pfanne", "asiatisch", "pasta"], mujaddara: ["vegetarisch", "topf", "orientalisch", "reis"],
+  cordonbleuhuhn: ["huhn", "ofen", "österreichisch"], tortelliniauflauf: ["fleisch", "ofen", "auflauf", "pasta", "rahm"], gefuellteofenerdaepfel: ["fleisch", "ofen", "österreichisch"], wuerstelblech: ["fleisch", "ofen", "österreichisch", "onepot"], polentaschnitten: ["vegetarisch", "pfanne", "mediterran"], lachslaibchen: ["fisch", "pfanne", "fingerfood"], sushibowl: ["fisch", "asiatisch", "reis", "bowl"], ratatouillecouscous: ["vegetarisch", "topf", "mediterran"], paellahuhn: ["huhn", "pfanne", "reis", "mediterran", "onepot"], saltimbocca: ["huhn", "pfanne", "mediterran"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
