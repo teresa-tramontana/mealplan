@@ -2053,6 +2053,155 @@ const RECIPES = [
       { icon: "boil", text: "Gieß {Hühnersuppe oder Gemüsebrühe} in die Pfanne, lass sie 1 Minute einkochen und rühr {Butter} ein.", timer: 60 },
       { icon: "serve", text: "Zahnstocher entfernen. Saltimbocca mit der Sauce und den Rosmarinerdäpfeln servieren." }
     ]
+  },
+  {
+    id: "flammkuchen", name: "Flammkuchen mit Speck und Zwiebeln", origin: "Österreich", flag: "AT", time: 15, wait: 15,
+    colors: ["#E9C98E", "#F4ECDF", "#C8743F", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Flammkuchenteig (Kühlregal)", 2, "Packung", "fresh"], ["Sauerrahm", 250, "g", "fresh"], ["Speckwürfel", 120, "g", "meat"], ["Zwiebeln", 2, "Stk", "veg"], ["Schnittlauch", 0.5, "Bund", "veg"], ["Muskatnuss", 0, "", "pantry"], ["Gemischter Salat", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 230 Grad Ober-/Unterhitze vor, so heiß wie es geht." },
+      { icon: "chop", text: "Schäle {Zwiebeln}, halbiere sie und schneide sie in hauchdünne Halbringe." },
+      { icon: "mix", text: "Verrühre {Sauerrahm} mit einer Prise Salz, Pfeffer und etwas {Muskatnuss}." },
+      { icon: "mix", text: "Roll {Flammkuchenteig (Kühlregal)} samt Backpapier auf zwei Bleche aus. Streich den Rahm dünn darauf, lass rundum 1 cm frei, und verteil Zwiebeln und {Speckwürfel} darüber." },
+      { icon: "oven", text: "Backe die Flammkuchen nacheinander auf der untersten Schiene je 12 bis 15 Minuten, bis die Ränder knusprig braun sind.", timer: 900 },
+      { icon: "serve", text: "Schneide {Schnittlauch} in Röllchen und streu ihn darüber. In Stücke schneiden und mit {Gemischter Salat} servieren." }
+    ]
+  },
+  {
+    id: "krautroulandenauflauf", name: "Krautrouladen-Auflauf mit Faschiertem und Reis", origin: "Österreich", flag: "AT", time: 30, wait: 35,
+    colors: ["#9FB07E", "#F4ECDF", "#B5482F", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Weißkraut", 600, "g", "veg"], ["Gemischtes Faschiertes", 400, "g", "meat"], ["Langkornreis", 100, "g", "dry"], ["Zwiebel", 1, "Stk", "veg"], ["Passierte Paradeiser", 500, "g", "dry"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Kümmel", 0.5, "TL", "pantry"], ["Sauerrahm", 125, "g", "fresh"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Langkornreis} 10 Minuten in Salzwasser vor, er soll noch Biss haben. Abgießen. Heize den Ofen auf 190 Grad Ober-/Unterhitze vor.", timer: 600 },
+      { icon: "chop", text: "Entferne den Strunk von {Weißkraut} und schneide es in 1 cm breite Streifen. Schäle {Zwiebel} und hacke sie fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf starker Hitze. Brate {Gemischtes Faschiertes} mit der Zwiebel 6 Minuten krümelig. Würze mit {Paprikapulver edelsüß}, Salz und Pfeffer und misch den Reis unter.", timer: 360 },
+      { icon: "pan", text: "Brate das Kraut mit {Kümmel} in derselben Pfanne oder einem Topf 6 Minuten an, bis es zusammenfällt. Salzen.", timer: 360 },
+      { icon: "oven", text: "Schichte in einer Auflaufform die Hälfte des Krauts, das Faschierte und das restliche Kraut. Gieß {Passierte Paradeiser} darüber und deck die Form mit Alufolie ab. 30 Minuten backen, dann ohne Folie noch 5 Minuten.", timer: 2100 },
+      { icon: "serve", text: "Mit je einem Klecks {Sauerrahm} servieren." }
+    ]
+  },
+  {
+    id: "topfengriessauflauf", name: "Topfen-Grieß-Auflauf mit Beeren", origin: "Österreich", flag: "AT", time: 15, wait: 35,
+    colors: ["#F4ECDF", "#E9C98E", "#8C3A5B", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Topfen (20 %)", 500, "g", "fresh"], ["Weizengrieß", 80, "g", "dry"], ["Eier", 3, "Stk", "fresh"], ["Zucker", 60, "g", "pantry"], ["Vanillezucker", 1, "Packung", "pantry"], ["Milch", 100, "ml", "fresh"], ["Beeren (frisch oder TK)", 250, "g", "frozen"], ["Butter", 1, "EL", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 180 Grad Ober-/Unterhitze vor. Fette eine Auflaufform mit {Butter} ein." },
+      { icon: "mix", text: "Trenne {Eier}. Verrühre die Dotter mit {Topfen (20 %)}, {Weizengrieß}, {Milch}, {Vanillezucker} und der Hälfte von {Zucker} zu einer glatten Masse. 10 Minuten quellen lassen.", timer: 600 },
+      { icon: "mix", text: "Schlag das Eiweiß mit dem restlichen Zucker und einer Prise Salz steif. Heb es vorsichtig in zwei Portionen unter die Topfenmasse." },
+      { icon: "mix", text: "Verteil {Beeren (frisch oder TK)} in der Form und streich die Masse darüber. TK-Beeren musst du nicht auftauen." },
+      { icon: "oven", text: "Backe den Auflauf 30 bis 35 Minuten, bis er aufgegangen und oben goldbraun ist. Ein Holzspieß in der Mitte bleibt sauber.", timer: 2100 },
+      { icon: "serve", text: "Kurz abkühlen lassen und lauwarm servieren." }
+    ]
+  },
+  {
+    id: "bauernomelett", name: "Bauernomelett mit Erdäpfeln, Speck und Schnittlauch", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#E9C98E", "#F4ECDF", "#C8743F", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Gekochte Erdäpfel vom Vortag", 500, "g", "veg"], ["Speckwürfel", 100, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Eier", 6, "Stk", "fresh"], ["Milch", 4, "EL", "fresh"], ["Geriebener Käse", 60, "g", "fresh"], ["Schnittlauch", 0.5, "Bund", "veg"], ["Butterschmalz", 1, "EL", "pantry"], ["Paradeiser", 3, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schäle {Gekochte Erdäpfel vom Vortag} und schneide sie in dünne Scheiben. Schäle {Zwiebel} und schneide sie in feine Streifen. Schneide {Schnittlauch} in Röllchen." },
+      { icon: "pan", text: "Erhitze {Butterschmalz} in einer großen beschichteten Pfanne auf mittlerer Hitze. Brate {Speckwürfel} und Zwiebel 3 Minuten, gib die Erdäpfel dazu und brate sie 8 Minuten unter Wenden goldbraun.", timer: 660 },
+      { icon: "mix", text: "Verquirle {Eier} mit {Milch}, der Hälfte des Schnittlauchs und einer Prise Salz." },
+      { icon: "pan", text: "Gieß die Eier über die Erdäpfel, streu {Geriebener Käse} darüber und lass alles mit Deckel auf kleiner Hitze 6 bis 8 Minuten stocken, bis die Oberfläche fest ist.", timer: 480 },
+      { icon: "chop", text: "Schneide {Paradeiser} in Scheiben, salze sie leicht." },
+      { icon: "serve", text: "Omelett in Stücke schneiden, mit dem restlichen Schnittlauch bestreuen und mit den Paradeisern servieren." }
+    ]
+  },
+  {
+    id: "mohnnudeln", name: "Mohnnudeln mit Apfelmus", origin: "Österreich", flag: "AT", time: 20,
+    colors: ["#5E564B", "#F4ECDF", "#E9C98E", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Bandnudeln oder Erdäpfelnudeln", 300, "g", "dry"], ["Gemahlener Mohn", 80, "g", "dry"], ["Butter", 60, "g", "fresh"], ["Staubzucker", 3, "EL", "pantry"], ["Apfelmus", 300, "g", "dry"], ["Zimt", 0.5, "TL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Bandnudeln oder Erdäpfelnudeln} in Salzwasser nach Packung, etwa 8 Minuten, bis sie weich sind. Abgießen.", timer: 480 },
+      { icon: "pan", text: "Lass {Butter} in einer großen Pfanne auf mittlerer Hitze schmelzen, bis sie leicht schäumt.", timer: 120 },
+      { icon: "mix", text: "Rühr {Gemahlener Mohn} und die Hälfte von {Staubzucker} in die Butter und röste alles 1 Minute, bis es duftet. Nicht braun werden lassen.", timer: 60 },
+      { icon: "mix", text: "Gib die Nudeln dazu und schwenk sie, bis sie rundum mit Mohnbutter überzogen sind." },
+      { icon: "mix", text: "Erwärme {Apfelmus} kurz mit {Zimt} in einem kleinen Topf." },
+      { icon: "serve", text: "Nudeln auf Teller geben, mit dem restlichen Staubzucker bestreuen und das warme Apfelmus dazu servieren." }
+    ]
+  },
+  {
+    id: "kaeferbohnensalat", name: "Warmer Käferbohnensalat mit Kernöl, Ei und Erdäpfeln", origin: "Österreich", flag: "AT", time: 20,
+    colors: ["#5E3A2A", "#F4ECDF", "#7F9E5E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Käferbohnen (Dose)", 2, "Dose", "dry"], ["Kleine Erdäpfel (Drillinge)", 500, "g", "veg"], ["Eier", 4, "Stk", "fresh"], ["Rote Zwiebel", 1, "Stk", "veg"], ["Kürbiskernöl", 4, "EL", "pantry"], ["Apfelessig", 3, "EL", "pantry"], ["Vogerlsalat", 80, "g", "veg"], ["Bauernbrot", 3, "Scheibe", "bread"]
+    ],
+    steps: [
+      { icon: "boil", text: "Koche {Kleine Erdäpfel (Drillinge)} mit Schale in Salzwasser 15 Minuten weich. Koche {Eier} in einem zweiten Topf 9 Minuten hart und schreck sie kalt ab.", timer: 900 },
+      { icon: "chop", text: "Schäle {Rote Zwiebel} und schneide sie in sehr feine Ringe. Gieß {Käferbohnen (Dose)} in ein Sieb und spül sie ab." },
+      { icon: "mix", text: "Verrühre {Apfelessig}, 3 EL warmes Wasser, 1 TL Salz und Pfeffer. Misch Bohnen, Zwiebel und die halbierten warmen Erdäpfel damit." },
+      { icon: "mix", text: "Wasche {Vogerlsalat} und heb ihn unter. Träufle {Kürbiskernöl} darüber." },
+      { icon: "serve", text: "Schäl die Eier, viertle sie und leg sie auf den Salat. Mit {Bauernbrot} servieren." }
+    ]
+  },
+  {
+    id: "pitapizza", name: "Pita-Pizzen mit Schinken, Mais und Mozzarella", origin: "Italien", flag: "IT", time: 15, wait: 10,
+    colors: ["#C9503A", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Pita- oder Fladenbrote", 4, "Stk", "bread"], ["Passierte Paradeiser", 200, "g", "dry"], ["Oregano", 1, "TL", "pantry"], ["Kochschinken", 150, "g", "meat"], ["Mais (Dose)", 150, "g", "dry"], ["Mozzarella", 2, "Stk", "fresh"], ["Rucola oder Basilikum", 1, "Handvoll", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 220 Grad Ober-/Unterhitze vor und lege ein Blech mit Backpapier aus." },
+      { icon: "mix", text: "Würze {Passierte Paradeiser} mit {Oregano} und einer Prise Salz." },
+      { icon: "chop", text: "Schneide {Kochschinken} in Streifen. Lass {Mais (Dose)} abtropfen. Zupf {Mozzarella} in kleine Stücke." },
+      { icon: "mix", text: "Leg {Pita- oder Fladenbrote} aufs Blech, bestreich sie mit der Sauce und belege sie mit Schinken, Mais und Mozzarella." },
+      { icon: "oven", text: "Backe die Pita-Pizzen 8 bis 10 Minuten, bis der Käse geschmolzen ist und die Ränder knusprig sind.", timer: 600 },
+      { icon: "serve", text: "Mit {Rucola oder Basilikum} belegen und in Stücke schneiden." }
+    ]
+  },
+  {
+    id: "piroggen", name: "Piroggen mit Röstzwiebeln und Sauerrahm", origin: "Polen", flag: "PL", time: 20,
+    colors: ["#E9C98E", "#F4ECDF", "#C69A6A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Piroggen mit Erdäpfel-Topfen-Fülle (TK)", 800, "g", "frozen"], ["Zwiebeln", 2, "Stk", "veg"], ["Butter", 40, "g", "fresh"], ["Sauerrahm", 200, "g", "fresh"], ["Dille", 0.5, "Bund", "veg"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Bring in einem großen Topf Salzwasser zum Kochen. Gib {Piroggen mit Erdäpfel-Topfen-Fülle (TK)} hinein und koche sie nach Packung, meist 4 bis 5 Minuten, bis sie oben schwimmen. Mit einem Schaumlöffel herausheben.", timer: 300 },
+      { icon: "chop", text: "Schäle {Zwiebeln} und schneide sie in feine Halbringe." },
+      { icon: "pan", text: "Lass {Butter} in einer großen Pfanne auf mittlerer Hitze schmelzen und brate die Zwiebeln 8 Minuten, bis sie goldbraun sind.", timer: 480 },
+      { icon: "pan", text: "Gib die Piroggen in die Pfanne und brate sie 2 Minuten pro Seite, bis sie leicht knusprig sind.", timer: 240 },
+      { icon: "chop", text: "Hacke {Dille} fein und rühr sie unter {Sauerrahm}. Schneide {Gurke} in dünne Scheiben und salze sie leicht." },
+      { icon: "serve", text: "Piroggen mit den Röstzwiebeln, dem Dillrahm und dem Gurkensalat servieren." }
+    ]
+  },
+  {
+    id: "okonomiyaki", name: "Okonomiyaki – japanische Krautpfannkuchen", origin: "Japan", flag: "JP", time: 30,
+    colors: ["#C8743F", "#F5F1E8", "#9FB07E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Weißkraut", 300, "g", "veg"], ["Glattes Mehl", 150, "g", "pantry"], ["Eier", 3, "Stk", "fresh"], ["Gemüsebrühe", 150, "ml", "pantry"], ["Frühlingszwiebeln", 3, "Stk", "veg"], ["Frühstücksspeck", 6, "Scheibe", "meat"], ["Öl", 2, "EL", "pantry"], ["Ketchup", 3, "EL", "pantry"], ["Worcestersauce", 1, "EL", "pantry"], ["Mayonnaise", 3, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Weißkraut} in sehr feine Streifen und dann quer in 2 cm Stücke. Schneide {Frühlingszwiebeln} in feine Ringe." },
+      { icon: "mix", text: "Verrühre {Glattes Mehl}, {Eier}, {Gemüsebrühe} und eine Prise Salz zu einem glatten Teig. Heb Kraut und zwei Drittel der Frühlingszwiebeln unter." },
+      { icon: "pan", text: "Erhitze die Hälfte von {Öl} in einer beschichteten Pfanne auf mittlerer Hitze. Gib die Hälfte des Teigs hinein, streich ihn 2 cm dick rund und leg 3 Scheiben von {Frühstücksspeck} darauf.", timer: 60 },
+      { icon: "pan", text: "Brate den Pfannkuchen mit Deckel 5 Minuten, bis die Unterseite goldbraun ist. Wende ihn mithilfe eines Tellers und brate ihn noch 5 Minuten, bis er innen gar ist. Den zweiten genauso backen.", timer: 600 },
+      { icon: "mix", text: "Verrühre {Ketchup} und {Worcestersauce} zu einer Sauce." },
+      { icon: "serve", text: "Bestreiche die Pfannkuchen mit der Sauce, zieh Streifen von {Mayonnaise} darüber, streu die restlichen Frühlingszwiebeln darauf und schneide sie in Stücke." }
+    ]
+  },
+  {
+    id: "cashewhuhn", name: "Huhn mit Cashews und Brokkoli", origin: "China", flag: "CN", time: 25,
+    colors: ["#E9C98E", "#F5F1E8", "#7F9E5E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Jasminreis", 250, "g", "dry"], ["Hühnerbrust", 450, "g", "meat"], ["Brokkoli", 1, "Stk", "veg"], ["Cashewkerne (ungesalzen)", 60, "g", "dry"], ["Knoblauch", 2, "Zehe", "veg"], ["Ingwer", 2, "cm", "veg"], ["Sojasauce (salzreduziert)", 3, "EL", "pantry"], ["Honig", 1, "EL", "pantry"], ["Speisestärke", 1, "TL", "pantry"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Wasch {Jasminreis}, koche ihn mit der eineinhalbfachen Menge Wasser auf und lass ihn mit Deckel auf kleinster Flamme 15 Minuten quellen.", timer: 900 },
+      { icon: "chop", text: "Schneide {Hühnerbrust} in 2 cm Würfel. Teile {Brokkoli} in kleine Röschen. Hacke {Knoblauch} fein und reibe geschälten {Ingwer}. Hacke {Cashewkerne (ungesalzen)} grob." },
+      { icon: "mix", text: "Verrühre {Sojasauce (salzreduziert)}, {Honig}, {Speisestärke} und 80 ml Wasser in einer Tasse." },
+      { icon: "pan", text: "Röste die Cashews in einer trockenen Pfanne 2 Minuten goldbraun und nimm sie heraus. Erhitze {Öl} in der Pfanne auf starker Hitze und brate das Huhn 5 Minuten, bis es nicht mehr rosa ist.", timer: 420 },
+      { icon: "pan", text: "Gib Brokkoli, Knoblauch, Ingwer und 3 EL Wasser dazu und brate alles mit Deckel 4 Minuten, bis der Brokkoli bissfest ist. Gieß die Sauce dazu und lass sie 1 Minute andicken.", timer: 300 },
+      { icon: "serve", text: "Cashews darüberstreuen und mit Reis servieren." }
+    ]
   }
 ];
 
@@ -2070,6 +2219,7 @@ const TAGS = {
   cevapcici: ["faschiert", "pfanne", "österreichisch", "fingerfood"], kohlrabigratin: ["fleisch", "ofen", "auflauf", "österreichisch", "rahm"], gebackenerkarfiol: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], wienerschnitzel: ["fleisch", "pfanne", "österreichisch"], spaetzleauflauf: ["vegetarisch", "ofen", "auflauf", "österreichisch", "rahm"], putenspiesse: ["fleisch", "pfanne", "reis", "fingerfood"], bamigoreng: ["huhn", "pfanne", "asiatisch", "pasta"], pide: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], fiskgratang: ["fisch", "ofen", "auflauf", "nordisch"], japchae: ["fleisch", "pfanne", "asiatisch", "pasta"],
   rahmwirsing: ["vegetarisch", "topf", "österreichisch", "rahm", "ei"], schweinsfiletmaroni: ["fleisch", "pfanne", "österreichisch"], roteruebenlaibchen: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], risipisi: ["fleisch", "topf", "österreichisch", "reis", "onepot"], topfennudeln: ["fleisch", "pasta", "österreichisch", "pfanne"], schwammerlgulasch: ["vegetarisch", "topf", "österreichisch", "rahm"], pastanorma: ["vegetarisch", "pasta", "mediterran"], saagpaneer: ["vegetarisch", "topf", "orientalisch", "reis"], yakisoba: ["huhn", "pfanne", "asiatisch", "pasta"], mujaddara: ["vegetarisch", "topf", "orientalisch", "reis"],
   cordonbleuhuhn: ["huhn", "ofen", "österreichisch"], tortelliniauflauf: ["fleisch", "ofen", "auflauf", "pasta", "rahm"], gefuellteofenerdaepfel: ["fleisch", "ofen", "österreichisch"], wuerstelblech: ["fleisch", "ofen", "österreichisch", "onepot"], polentaschnitten: ["vegetarisch", "pfanne", "mediterran"], lachslaibchen: ["fisch", "pfanne", "fingerfood"], sushibowl: ["fisch", "asiatisch", "reis", "bowl"], ratatouillecouscous: ["vegetarisch", "topf", "mediterran"], paellahuhn: ["huhn", "pfanne", "reis", "mediterran", "onepot"], saltimbocca: ["huhn", "pfanne", "mediterran"],
+  flammkuchen: ["fleisch", "ofen", "fingerfood"], krautroulandenauflauf: ["faschiert", "ofen", "auflauf", "österreichisch"], topfengriessauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], bauernomelett: ["fleisch", "pfanne", "österreichisch", "ei"], mohnnudeln: ["vegetarisch", "süß", "österreichisch", "pasta"], kaeferbohnensalat: ["vegetarisch", "österreichisch", "ei"], pitapizza: ["fleisch", "ofen", "fingerfood", "mediterran"], piroggen: ["vegetarisch", "pfanne"], okonomiyaki: ["fleisch", "pfanne", "asiatisch", "ei"], cashewhuhn: ["huhn", "pfanne", "asiatisch", "reis"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
