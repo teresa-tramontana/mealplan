@@ -2202,6 +2202,154 @@ const RECIPES = [
       { icon: "pan", text: "Gib Brokkoli, Knoblauch, Ingwer und 3 EL Wasser dazu und brate alles mit Deckel 4 Minuten, bis der Brokkoli bissfest ist. Gieß die Sauce dazu und lass sie 1 Minute andicken.", timer: 300 },
       { icon: "serve", text: "Cashews darüberstreuen und mit Reis servieren." }
     ]
+  },
+  {
+    id: "putenpreiselbeer", name: "Putenbrust in Preiselbeer-Rahm mit Erdäpfelpüree", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#8C3A5B", "#F4ECDF", "#E9C98E", "#9FB07E"], kid: "",
+    ingredients: [
+      ["Putenbrust", 450, "g", "meat"], ["Mehlige Erdäpfel", 700, "g", "veg"], ["Milch", 150, "ml", "fresh"], ["Butter", 30, "g", "fresh"], ["Zwiebel", 1, "Stk", "veg"], ["Preiselbeeren (Glas)", 3, "EL", "dry"], ["Schlagobers", 150, "ml", "fresh"], ["Hühnersuppe oder Gemüsebrühe", 100, "ml", "pantry"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in grobe Stücke und koche sie in Salzwasser 15 bis 18 Minuten, bis sie ganz weich sind.", timer: 1020 },
+      { icon: "chop", text: "Schneide {Putenbrust} in 1,5 cm dicke Medaillons und salze und pfeffere sie. Schäle {Zwiebel} und hacke sie fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einer Pfanne auf mittlerer bis starker Hitze. Brate die Medaillons pro Seite 3 Minuten, bis sie goldbraun und innen nicht mehr rosa sind. Herausnehmen und abdecken.", timer: 360 },
+      { icon: "boil", text: "Dünste die Zwiebel in derselben Pfanne 2 Minuten. Gieß {Hühnersuppe oder Gemüsebrühe} und {Schlagobers} dazu, rühr {Preiselbeeren (Glas)} ein und lass die Sauce 4 Minuten einköcheln, bis sie leicht dick ist. Mit Salz abschmecken.", timer: 360 },
+      { icon: "pan", text: "Leg die Pute mit dem ausgetretenen Saft zurück in die Sauce und lass sie 1 Minute ziehen.", timer: 60 },
+      { icon: "mix", text: "Gieß die Erdäpfel ab und stampfe sie mit warmer {Milch} und {Butter} zu einem cremigen Püree. Salzen." },
+      { icon: "serve", text: "Putenmedaillons mit dem Preiselbeer-Rahm und dem Püree servieren." }
+    ]
+  },
+  {
+    id: "sauerkrautauflauf", name: "Sauerkraut-Erdäpfel-Auflauf mit Selchfleisch", origin: "Österreich", flag: "AT", time: 25, wait: 25,
+    colors: ["#E8D2B0", "#F4ECDF", "#C69A6A", "#9FB07E"], kid: "",
+    ingredients: [
+      ["Mehlige Erdäpfel", 800, "g", "veg"], ["Sauerkraut", 400, "g", "fresh"], ["Selchfleisch oder Kochschinken", 200, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Milch", 150, "ml", "fresh"], ["Butter", 30, "g", "fresh"], ["Kümmel", 0.5, "TL", "pantry"], ["Geriebener Käse", 80, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in Stücke und koche sie in Salzwasser 15 Minuten weich. Heize den Ofen auf 200 Grad Ober-/Unterhitze vor.", timer: 900 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Schneide {Selchfleisch oder Kochschinken} in kleine Würfel. Lass {Sauerkraut} abtropfen und drück es leicht aus." },
+      { icon: "pan", text: "Brate Zwiebel und Fleisch in einem Topf mit der Hälfte von {Butter} 4 Minuten an. Gib Sauerkraut und {Kümmel} dazu und dünste es 5 Minuten mit.", timer: 540 },
+      { icon: "mix", text: "Gieß die Erdäpfel ab und stampfe sie mit warmer {Milch} und der restlichen Butter zu einem Püree. Salzen." },
+      { icon: "oven", text: "Streich die Hälfte des Pürees in eine Auflaufform, verteil das Sauerkraut darauf und deck es mit dem restlichen Püree ab. Streu {Geriebener Käse} darüber und backe alles 20 bis 25 Minuten, bis die Oberfläche goldbraun ist.", timer: 1500 },
+      { icon: "serve", text: "Kurz ruhen lassen und mit einem großen Löffel portionieren." }
+    ]
+  },
+  {
+    id: "zandersauerkraut", name: "Zander auf Rahmsauerkraut mit Petersilerdäpfeln", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#F4ECDF", "#E9C98E", "#9FB07E", "#C69A6A"], kid: "",
+    ingredients: [
+      ["Zanderfilets mit Haut", 4, "Stk", "meat"], ["Sauerkraut", 400, "g", "fresh"], ["Schlagobers", 100, "ml", "fresh"], ["Speckige Erdäpfel", 600, "g", "veg"], ["Petersilie", 0.5, "Bund", "veg"], ["Butter", 30, "g", "fresh"], ["Glattes Mehl", 2, "EL", "pantry"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Speckige Erdäpfel}, halbiere große und koche sie in Salzwasser 18 Minuten weich.", timer: 1080 },
+      { icon: "boil", text: "Gib {Sauerkraut} mit 50 ml Wasser in einen Topf und lass es mit Deckel 10 Minuten leise dünsten. Rühr {Schlagobers} ein und lass es 3 Minuten weiter köcheln, bis es cremig ist.", timer: 780 },
+      { icon: "mix", text: "Tupfe {Zanderfilets mit Haut} trocken, prüfe sie mit den Fingern auf Gräten und zieh sie mit einer Pinzette heraus. Salze die Filets und bestäube die Hautseite mit {Glattes Mehl}." },
+      { icon: "pan", text: "Erhitze {Öl} in einer Pfanne auf mittlerer bis starker Hitze. Brate die Filets mit der Hautseite nach unten 4 Minuten, bis die Haut knusprig ist. Wenden und noch 1 Minute braten.", timer: 300 },
+      { icon: "mix", text: "Hacke {Petersilie} fein. Gieß die Erdäpfel ab und schwenk sie mit {Butter} und Petersilie." },
+      { icon: "serve", text: "Rahmsauerkraut auf die Teller geben, den Zander mit der Haut nach oben darauflegen und die Erdäpfel daneben." }
+    ]
+  },
+  {
+    id: "scheiterhaufen", name: "Scheiterhaufen mit Äpfeln und Vanillesauce", origin: "Österreich", flag: "AT", time: 20, wait: 35,
+    colors: ["#E9C98E", "#F4ECDF", "#C69A6A", "#D99C8A"], kid: "",
+    ingredients: [
+      ["Semmeln oder Briochestriezel vom Vortag", 250, "g", "bread"], ["Milch", 400, "ml", "fresh"], ["Eier", 3, "Stk", "fresh"], ["Zucker", 50, "g", "pantry"], ["Äpfel", 3, "Stk", "veg"], ["Zimt", 1, "TL", "pantry"], ["Rosinen (optional)", 30, "g", "dry"], ["Butter", 30, "g", "fresh"], ["Vanillesauce (fertig)", 500, "ml", "fresh"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 180 Grad Ober-/Unterhitze vor. Fette eine Auflaufform mit etwas von {Butter} ein." },
+      { icon: "chop", text: "Schneide {Semmeln oder Briochestriezel vom Vortag} in 1 cm dicke Scheiben. Schäle {Äpfel}, entferne das Kerngehäuse und schneide sie in dünne Spalten." },
+      { icon: "mix", text: "Verquirle {Milch}, {Eier}, {Zucker} und eine Prise Salz in einer Schüssel." },
+      { icon: "mix", text: "Schichte Brot und Äpfel abwechselnd in die Form. Streu {Zimt} und {Rosinen (optional)} zwischen die Schichten. Gieß die Eiermilch gleichmäßig darüber und drück das Brot leicht an. 10 Minuten ziehen lassen.", timer: 600 },
+      { icon: "oven", text: "Leg die restliche Butter in Flöckchen darauf und backe den Scheiterhaufen 30 bis 35 Minuten, bis er goldbraun und die Eiermilch gestockt ist.", timer: 2100 },
+      { icon: "serve", text: "Erwärme {Vanillesauce (fertig)} kurz und serviere sie zum warmen Scheiterhaufen." }
+    ]
+  },
+  {
+    id: "weihnachtsblech", name: "Weihnachtliches Huhn-Blech mit Kohlsprossen und Maroni", origin: "Österreich", flag: "AT", time: 20, wait: 40,
+    colors: ["#7F9E5E", "#F4ECDF", "#7A4E33", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Hühnerunterkeulen", 8, "Stk", "meat"], ["Kohlsprossen", 400, "g", "veg"], ["Speckige Erdäpfel", 600, "g", "veg"], ["Maroni (gekocht, vakuumiert)", 200, "g", "dry"], ["Rote Zwiebel", 1, "Stk", "veg"], ["Olivenöl", 3, "EL", "pantry"], ["Honig", 2, "EL", "pantry"], ["Senf", 1, "EL", "pantry"], ["Thymian", 3, "Zweig", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Umluft vor und lege ein großes Blech mit Backpapier aus." },
+      { icon: "chop", text: "Putze {Kohlsprossen} und halbiere sie. Wasche {Speckige Erdäpfel} und schneide sie in 3 cm große Stücke. Schäle {Rote Zwiebel} und schneide sie in Spalten." },
+      { icon: "mix", text: "Verrühre {Olivenöl}, {Honig}, {Senf}, 1 TL Salz und die Blätter von {Thymian}. Wende {Hühnerunterkeulen} darin und leg sie auf das Blech." },
+      { icon: "mix", text: "Mische Gemüse und Erdäpfel mit dem restlichen Honig-Senf-Öl und verteil alles rund um das Huhn." },
+      { icon: "oven", text: "Backe alles 30 Minuten. Gib dann {Maroni (gekocht, vakuumiert)} dazu und backe weitere 10 Minuten, bis das Huhn goldbraun ist und beim Einstechen klarer Saft austritt.", timer: 2400 },
+      { icon: "serve", text: "Direkt vom Blech servieren." }
+    ]
+  },
+  {
+    id: "kuerbisrisotto", name: "Kürbis-Risotto mit Parmesan", origin: "Italien", flag: "IT", time: 30,
+    colors: ["#E39B4F", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Risottoreis", 250, "g", "dry"], ["Hokkaido-Kürbis", 400, "g", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Gemüsebrühe", 900, "ml", "pantry"], ["Butter", 30, "g", "fresh"], ["Parmesan", 50, "g", "fresh"], ["Olivenöl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "chop", text: "Wasche {Hokkaido-Kürbis}, entkerne ihn und schneide ihn mit Schale in 1 cm kleine Würfel. Schäle {Zwiebel} und hacke sie fein. Erhitze {Gemüsebrühe} in einem kleinen Topf." },
+      { icon: "pan", text: "Erhitze {Olivenöl} und die Hälfte von {Butter} in einem breiten Topf auf mittlerer Hitze. Dünste Zwiebel und Kürbis 4 Minuten, gib {Risottoreis} dazu und rühr 1 Minute, bis die Körner glänzen.", timer: 300 },
+      { icon: "boil", text: "Gieß einen Schöpfer heiße Brühe dazu und rühr, bis sie fast aufgesogen ist. Mach so weiter, etwa 18 Minuten, bis der Reis cremig und gerade weich ist. Der Kürbis zerfällt dabei teilweise und macht das Risotto orange.", timer: 1080 },
+      { icon: "mix", text: "Nimm den Topf vom Herd. Reibe {Parmesan} dazu, rühr die restliche Butter unter und schmeck mit Salz und Pfeffer ab." },
+      { icon: "serve", text: "Mit Deckel 2 Minuten ruhen lassen und in tiefen Tellern servieren." }
+    ]
+  },
+  {
+    id: "raclettekartoffeln", name: "Raclette-Erdäpfel aus dem Ofen mit Gurkerl", origin: "Schweiz", flag: "CH", time: 15, wait: 35,
+    colors: ["#E9C98E", "#F4ECDF", "#7F9E5E", "#C69A6A"], kid: "",
+    ingredients: [
+      ["Kleine Erdäpfel (Drillinge)", 800, "g", "veg"], ["Raclettekäse in Scheiben", 250, "g", "fresh"], ["Olivenöl", 2, "EL", "pantry"], ["Essiggurkerl", 6, "Stk", "dry"], ["Silberzwiebeln (Glas)", 80, "g", "dry"], ["Kochschinken (optional)", 100, "g", "meat"], ["Gemischter Salat", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Halbiere {Kleine Erdäpfel (Drillinge)}, misch sie mit {Olivenöl} und Salz und leg sie mit der Schnittfläche nach unten auf ein Blech mit Backpapier." },
+      { icon: "oven", text: "Backe die Erdäpfel 25 Minuten, bis sie weich und unten goldbraun sind.", timer: 1500 },
+      { icon: "chop", text: "Schneide {Raclettekäse in Scheiben} in Stücke, die etwas größer sind als die Erdäpfelhälften." },
+      { icon: "oven", text: "Dreh die Erdäpfel um, leg auf jede Hälfte ein Stück Käse und backe sie noch 5 bis 8 Minuten, bis der Käse geschmolzen ist und Blasen wirft.", timer: 480 },
+      { icon: "serve", text: "Mit {Essiggurkerl}, {Silberzwiebeln (Glas)}, {Kochschinken (optional)} und {Gemischter Salat} servieren." }
+    ]
+  },
+  {
+    id: "chickenpotpie", name: "Huhn-Pie mit Gemüse unter Blätterteig", origin: "USA", flag: "US", time: 25, wait: 25,
+    colors: ["#E9C98E", "#F4ECDF", "#8FAE7F", "#C8743F"], kid: "",
+    ingredients: [
+      ["Hühnerbrust", 400, "g", "meat"], ["Karotten", 2, "Stk", "veg"], ["Erbsen", 150, "g", "frozen"], ["Champignons", 150, "g", "veg"], ["Zwiebel", 1, "Stk", "veg"], ["Butter", 30, "g", "fresh"], ["Glattes Mehl", 2, "EL", "pantry"], ["Hühnersuppe oder Gemüsebrühe", 250, "ml", "pantry"], ["Schlagobers", 100, "ml", "fresh"], ["Blätterteig (Kühlregal)", 1, "Packung", "fresh"], ["Eier", 1, "Stk", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor. Schneide {Hühnerbrust} in 2 cm Würfel. Schäle {Karotten} und schneide sie in Scheiben. Schneide {Champignons} in Viertel und schäle und hacke {Zwiebel}." },
+      { icon: "pan", text: "Lass {Butter} in einem großen Topf auf mittlerer Hitze schmelzen. Brate Huhn, Zwiebel, Karotten und Pilze 6 Minuten, bis das Huhn nicht mehr rosa ist.", timer: 360 },
+      { icon: "boil", text: "Streu {Glattes Mehl} darüber und rühr 1 Minute. Gieß {Hühnersuppe oder Gemüsebrühe} und {Schlagobers} unter Rühren dazu und lass alles 3 Minuten köcheln, bis es dick ist. Rühr {Erbsen} unter und salze und pfeffere.", timer: 240 },
+      { icon: "mix", text: "Fülle die Masse in eine Auflaufform. Leg {Blätterteig (Kühlregal)} darüber, drück den Rand an und schneide zwei kleine Schlitze in die Mitte. Bestreich den Teig mit verquirltem {Eier}." },
+      { icon: "oven", text: "Backe den Pie 20 bis 25 Minuten, bis der Teig aufgegangen und goldbraun ist.", timer: 1500 },
+      { icon: "serve", text: "5 Minuten ruhen lassen, dann mit einem großen Löffel portionieren." }
+    ]
+  },
+  {
+    id: "gyudon", name: "Gyudon – Rindfleisch mit Zwiebeln auf Reis", origin: "Japan", flag: "JP", time: 25,
+    colors: ["#7A4E33", "#F5F1E8", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Sushi- oder Jasminreis", 250, "g", "dry"], ["Rindfleisch hauchdünn geschnitten", 350, "g", "meat"], ["Zwiebeln", 2, "Stk", "veg"], ["Sojasauce (salzreduziert)", 3, "EL", "pantry"], ["Honig", 1, "EL", "pantry"], ["Gemüsebrühe", 200, "ml", "pantry"], ["Frühlingszwiebel", 1, "Stk", "veg"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "rice", text: "Wasch {Sushi- oder Jasminreis}, koch ihn mit der eineinhalbfachen Menge Wasser auf und lass ihn mit Deckel auf kleinster Flamme 15 Minuten quellen.", timer: 900 },
+      { icon: "chop", text: "Schäle {Zwiebeln} und schneide sie in dünne Streifen. Schneide {Rindfleisch hauchdünn geschnitten} in mundgerechte Stücke, falls nötig." },
+      { icon: "boil", text: "Gib {Gemüsebrühe}, {Sojasauce (salzreduziert)} und {Honig} in eine breite Pfanne und bring alles zum Köcheln. Lass die Zwiebeln darin 5 Minuten weich köcheln.", timer: 300 },
+      { icon: "boil", text: "Leg das Rindfleisch hinein und lass es 2 bis 3 Minuten mitköcheln, bis es nicht mehr rosa ist. Nicht länger, sonst wird es zäh.", timer: 180 },
+      { icon: "chop", text: "Schneide {Frühlingszwiebel} in feine Ringe und {Gurke} in dünne Scheiben." },
+      { icon: "serve", text: "Reis in Schüsseln füllen, Fleisch, Zwiebeln und etwas Sud darübergeben und mit Frühlingszwiebel bestreuen. Gurke dazu servieren." }
+    ]
+  },
+  {
+    id: "croquemonsieur", name: "Croque Monsieur aus dem Ofen mit Salat", origin: "Frankreich", flag: "FR", time: 20, wait: 12,
+    colors: ["#E9C98E", "#F4ECDF", "#D99C8A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Toastbrot", 8, "Scheibe", "bread"], ["Kochschinken", 6, "Scheibe", "meat"], ["Geriebener Käse", 150, "g", "fresh"], ["Butter", 20, "g", "fresh"], ["Glattes Mehl", 1, "EL", "pantry"], ["Milch", 200, "ml", "fresh"], ["Muskatnuss", 0, "", "pantry"], ["Gemischter Salat", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 220 Grad Ober-/Unterhitze vor und lege ein Blech mit Backpapier aus." },
+      { icon: "boil", text: "Lass {Butter} in einem kleinen Topf schmelzen, rühr {Glattes Mehl} ein und gieß nach 1 Minute {Milch} unter ständigem Rühren dazu. 3 Minuten köcheln lassen, bis eine dicke Sauce entsteht. Mit Salz und {Muskatnuss} würzen und die Hälfte von {Geriebener Käse} einrühren.", timer: 240 },
+      { icon: "mix", text: "Leg 4 Scheiben {Toastbrot} aufs Blech, bestreich sie dünn mit Sauce, leg {Kochschinken} darauf und deck sie mit den übrigen Toastscheiben ab." },
+      { icon: "oven", text: "Streich die restliche Sauce oben drauf, streu den restlichen Käse darüber und backe die Toasts 10 bis 12 Minuten, bis sie goldbraun und knusprig sind.", timer: 720 },
+      { icon: "serve", text: "Diagonal halbieren und mit {Gemischter Salat} servieren." }
+    ]
   }
 ];
 
@@ -2220,6 +2368,7 @@ const TAGS = {
   rahmwirsing: ["vegetarisch", "topf", "österreichisch", "rahm", "ei"], schweinsfiletmaroni: ["fleisch", "pfanne", "österreichisch"], roteruebenlaibchen: ["vegetarisch", "pfanne", "österreichisch", "fingerfood"], risipisi: ["fleisch", "topf", "österreichisch", "reis", "onepot"], topfennudeln: ["fleisch", "pasta", "österreichisch", "pfanne"], schwammerlgulasch: ["vegetarisch", "topf", "österreichisch", "rahm"], pastanorma: ["vegetarisch", "pasta", "mediterran"], saagpaneer: ["vegetarisch", "topf", "orientalisch", "reis"], yakisoba: ["huhn", "pfanne", "asiatisch", "pasta"], mujaddara: ["vegetarisch", "topf", "orientalisch", "reis"],
   cordonbleuhuhn: ["huhn", "ofen", "österreichisch"], tortelliniauflauf: ["fleisch", "ofen", "auflauf", "pasta", "rahm"], gefuellteofenerdaepfel: ["fleisch", "ofen", "österreichisch"], wuerstelblech: ["fleisch", "ofen", "österreichisch", "onepot"], polentaschnitten: ["vegetarisch", "pfanne", "mediterran"], lachslaibchen: ["fisch", "pfanne", "fingerfood"], sushibowl: ["fisch", "asiatisch", "reis", "bowl"], ratatouillecouscous: ["vegetarisch", "topf", "mediterran"], paellahuhn: ["huhn", "pfanne", "reis", "mediterran", "onepot"], saltimbocca: ["huhn", "pfanne", "mediterran"],
   flammkuchen: ["fleisch", "ofen", "fingerfood"], krautroulandenauflauf: ["faschiert", "ofen", "auflauf", "österreichisch"], topfengriessauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], bauernomelett: ["fleisch", "pfanne", "österreichisch", "ei"], mohnnudeln: ["vegetarisch", "süß", "österreichisch", "pasta"], kaeferbohnensalat: ["vegetarisch", "österreichisch", "ei"], pitapizza: ["fleisch", "ofen", "fingerfood", "mediterran"], piroggen: ["vegetarisch", "pfanne"], okonomiyaki: ["fleisch", "pfanne", "asiatisch", "ei"], cashewhuhn: ["huhn", "pfanne", "asiatisch", "reis"],
+  putenpreiselbeer: ["fleisch", "pfanne", "österreichisch", "rahm"], sauerkrautauflauf: ["fleisch", "ofen", "auflauf", "österreichisch"], zandersauerkraut: ["fisch", "pfanne", "österreichisch", "rahm"], scheiterhaufen: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], weihnachtsblech: ["huhn", "ofen", "onepot"], kuerbisrisotto: ["vegetarisch", "topf", "reis", "mediterran", "onepot"], raclettekartoffeln: ["vegetarisch", "ofen", "fingerfood"], chickenpotpie: ["huhn", "ofen", "auflauf", "rahm"], gyudon: ["fleisch", "asiatisch", "reis", "bowl"], croquemonsieur: ["fleisch", "ofen", "fingerfood"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
