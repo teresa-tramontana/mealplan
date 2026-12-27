@@ -2350,6 +2350,156 @@ const RECIPES = [
       { icon: "oven", text: "Streich die restliche Sauce oben drauf, streu den restlichen Käse darüber und backe die Toasts 10 bis 12 Minuten, bis sie goldbraun und knusprig sind.", timer: 720 },
       { icon: "serve", text: "Diagonal halbieren und mit {Gemischter Salat} servieren." }
     ]
+  },
+  {
+    id: "speckknoedel", name: "Speckknödel in Butter mit Vogerlsalat", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E9C98E", "#F4ECDF", "#C69A6A", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Knödelbrot", 250, "g", "bread"], ["Milch", 250, "ml", "fresh"], ["Eier", 2, "Stk", "fresh"], ["Speckwürfel", 120, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Petersilie", 0.5, "Bund", "veg"], ["Glattes Mehl", 2, "EL", "pantry"], ["Butter", 40, "g", "fresh"], ["Vogerlsalat", 100, "g", "veg"], ["Apfelessig", 2, "EL", "pantry"], ["Öl", 2, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "pan", text: "Schäle {Zwiebel} und hacke sie fein. Brate {Speckwürfel} und Zwiebel in einer Pfanne auf mittlerer Hitze 4 Minuten, bis die Zwiebel glasig ist.", timer: 240 },
+      { icon: "mix", text: "Erwärme {Milch} kurz und gieß sie über {Knödelbrot} in einer großen Schüssel. Gib Speck, Zwiebel, {Eier}, {Glattes Mehl}, gehackte {Petersilie} und 1 TL Salz dazu und knete alles gut durch. 10 Minuten rasten lassen.", timer: 600 },
+      { icon: "boil", text: "Bring in einem großen Topf reichlich Salzwasser zum Kochen." },
+      { icon: "chop", text: "Forme mit nassen Händen 8 Knödel, etwa so groß wie ein Tennisball, und drück sie fest zusammen, damit sie nicht zerfallen." },
+      { icon: "boil", text: "Leg die Knödel ins Wasser, schalte auf kleine Flamme und lass sie 15 Minuten leicht ziehen, nicht sprudelnd kochen. Sie sind fertig, wenn sie oben schwimmen.", timer: 900 },
+      { icon: "mix", text: "Wasche {Vogerlsalat} und mach ihn mit {Apfelessig}, {Öl} und einer Prise Salz an." },
+      { icon: "serve", text: "Lass {Butter} schmelzen, bis sie leicht nussig riecht. Knödel mit Schaumlöffel herausheben, mit der Butter beträufeln und mit dem Salat servieren." }
+    ]
+  },
+  {
+    id: "gefuelltechampignons", name: "Gefüllte Champignons mit Faschiertem und Käse", origin: "Österreich", flag: "AT", time: 25, wait: 20,
+    colors: ["#C69A6A", "#F4ECDF", "#E9C98E", "#7F9E5E"], kid: "",
+    ingredients: [
+      ["Große Champignons", 12, "Stk", "veg"], ["Gemischtes Faschiertes", 300, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 1, "Zehe", "veg"], ["Frischkäse", 100, "g", "fresh"], ["Geriebener Käse", 80, "g", "fresh"], ["Petersilie", 0.5, "Bund", "veg"], ["Baguette", 1, "Stk", "bread"], ["Olivenöl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 200 Grad Ober-/Unterhitze vor und lege ein Blech mit Backpapier aus." },
+      { icon: "chop", text: "Putze {Große Champignons} mit Küchenpapier, dreh die Stiele heraus und hacke sie fein. Schäle {Zwiebel} und hacke sie fein, presse {Knoblauch}. Hacke {Petersilie}." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einer Pfanne auf starker Hitze und brate {Gemischtes Faschiertes} 5 Minuten krümelig. Gib Zwiebel, Knoblauch und die gehackten Stiele dazu und brate 3 Minuten weiter. Salzen und pfeffern.", timer: 480 },
+      { icon: "mix", text: "Nimm die Pfanne vom Herd und rühr {Frischkäse} und die Petersilie unter." },
+      { icon: "oven", text: "Leg die Pilzköpfe mit der Öffnung nach oben aufs Blech, füll sie mit der Masse und streu {Geriebener Käse} darauf. 18 bis 20 Minuten backen, bis die Pilze weich und der Käse goldbraun ist.", timer: 1200 },
+      { icon: "serve", text: "Mit aufgeschnittenem {Baguette} servieren." }
+    ]
+  },
+  {
+    id: "hirsepfanne", name: "Hirse-Gemüse-Pfanne mit Feta", origin: "Österreich", flag: "AT", time: 25,
+    colors: ["#E9C98E", "#F4ECDF", "#7F9E5E", "#E39B4F"], kid: "",
+    ingredients: [
+      ["Hirse", 200, "g", "dry"], ["Gemüsebrühe", 450, "ml", "pantry"], ["Zucchini", 1, "Stk", "veg"], ["Karotten", 2, "Stk", "veg"], ["Erbsen", 150, "g", "frozen"], ["Frühlingszwiebeln", 2, "Stk", "veg"], ["Feta", 150, "g", "fresh"], ["Olivenöl", 2, "EL", "pantry"], ["Zitrone", 0.5, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "boil", text: "Spül {Hirse} in einem Sieb heiß ab, damit sie nicht bitter schmeckt. Koch sie mit {Gemüsebrühe} auf und lass sie mit Deckel auf kleiner Flamme 15 Minuten quellen, bis die Flüssigkeit aufgesogen ist.", timer: 900 },
+      { icon: "chop", text: "Schäle {Karotten} und schneide sie in kleine Würfel. Schneide {Zucchini} in Würfel von etwa 1 cm und {Frühlingszwiebeln} in Ringe." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einer großen Pfanne auf mittlerer Hitze. Brate die Karotten 4 Minuten, dann Zucchini und {Erbsen} weitere 4 Minuten, bis alles bissfest ist.", timer: 480 },
+      { icon: "mix", text: "Gib die Hirse und die Frühlingszwiebeln dazu und vermisch alles. Mit Salz und dem Saft von {Zitrone} abschmecken." },
+      { icon: "serve", text: "Auf Teller verteilen und {Feta} darüber bröseln." }
+    ]
+  },
+  {
+    id: "huhnreisfleisch", name: "Huhn-Reisfleisch mit Erbsen", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E9B44C", "#F4ECDF", "#7F9E5E", "#C8743F"], kid: "",
+    ingredients: [
+      ["Hühneroberkeulen ohne Haut", 450, "g", "meat"], ["Langkornreis", 250, "g", "dry"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 1, "Zehe", "veg"], ["Paprikapulver edelsüß", 2, "TL", "pantry"], ["Tomatenmark", 1, "EL", "pantry"], ["Hühnersuppe oder Gemüsebrühe", 600, "ml", "pantry"], ["Erbsen", 150, "g", "frozen"], ["Öl", 2, "EL", "pantry"], ["Geriebener Parmesan", 30, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schneide {Hühneroberkeulen ohne Haut} in 2 cm Würfel. Schäle {Zwiebel} und hacke sie fein, presse {Knoblauch}." },
+      { icon: "pan", text: "Erhitze {Öl} in einem breiten Topf auf mittlerer bis starker Hitze. Brate das Huhn 5 Minuten rundum an, gib Zwiebel und Knoblauch dazu und brate 2 Minuten weiter.", timer: 420 },
+      { icon: "mix", text: "Rühr {Tomatenmark}, {Paprikapulver edelsüß} und {Langkornreis} ein und brate alles 1 Minute unter Rühren." },
+      { icon: "boil", text: "Gieß {Hühnersuppe oder Gemüsebrühe} dazu, salze und lass alles mit Deckel auf kleiner Flamme 18 Minuten garen, bis der Reis weich ist. Zwischendurch einmal umrühren.", timer: 1080 },
+      { icon: "boil", text: "Rühr {Erbsen} unter und lass sie mit Deckel 3 Minuten heiß werden.", timer: 180 },
+      { icon: "serve", text: "Mit {Geriebener Parmesan} bestreuen und servieren." }
+    ]
+  },
+  {
+    id: "lachsroesti", name: "Lachsfilet mit Senf-Dillsauce und Erdäpfelrösti", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#E39B4F", "#F4ECDF", "#E9C98E", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Lachsfilet mit Haut", 450, "g", "meat"], ["Festkochende Erdäpfel", 600, "g", "veg"], ["Eier", 1, "Stk", "fresh"], ["Öl", 4, "EL", "pantry"], ["Sauerrahm", 150, "g", "fresh"], ["Senf", 1, "EL", "pantry"], ["Honig", 1, "TL", "pantry"], ["Dille", 0.5, "Bund", "veg"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "chop", text: "Schäle {Festkochende Erdäpfel} und reibe sie grob. Drück sie in einem sauberen Küchentuch kräftig aus. Mische sie mit {Eier} und 1 TL Salz." },
+      { icon: "pan", text: "Erhitze 3 EL von {Öl} in einer großen Pfanne auf mittlerer Hitze. Setz 6 flache Häufchen hinein, drück sie flach und brate sie pro Seite 5 Minuten, bis sie goldbraun und knusprig sind. Auf Küchenpapier legen.", timer: 600 },
+      { icon: "mix", text: "Hacke {Dille} fein und verrühre sie mit {Sauerrahm}, {Senf}, {Honig} und einer Prise Salz." },
+      { icon: "pan", text: "Teile {Lachsfilet mit Haut} in Portionen und salze sie. Brate sie im restlichen Öl mit der Hautseite nach unten 4 Minuten, wenden und noch 2 Minuten braten, bis der Fisch innen gerade nicht mehr glasig ist.", timer: 360 },
+      { icon: "chop", text: "Schneide {Gurke} in dünne Scheiben." },
+      { icon: "serve", text: "Lachs mit Rösti, Senf-Dillsauce und Gurke servieren." }
+    ]
+  },
+  {
+    id: "topfenerdaepfelnockerl", name: "Topfen-Erdäpfel-Nockerl mit Salbeibutter", origin: "Österreich", flag: "AT", time: 30,
+    colors: ["#F4ECDF", "#E9C98E", "#7F9E5E", "#C69A6A"], kid: "",
+    ingredients: [
+      ["Mehlige Erdäpfel", 500, "g", "veg"], ["Topfen (20 %)", 200, "g", "fresh"], ["Eier", 1, "Stk", "fresh"], ["Glattes Mehl", 120, "g", "pantry"], ["Butter", 50, "g", "fresh"], ["Salbeiblätter", 10, "Stk", "veg"], ["Parmesan", 40, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "boil", text: "Schäle {Mehlige Erdäpfel}, schneide sie in Stücke und koche sie in Salzwasser 15 Minuten weich. Gut abdampfen lassen und mit der Presse oder dem Stampfer fein zerdrücken.", timer: 900 },
+      { icon: "mix", text: "Knete die warmen Erdäpfel mit {Topfen (20 %)}, {Eier}, {Glattes Mehl} und 1 TL Salz rasch zu einem weichen Teig. Klebt er stark, etwas mehr Mehl dazu." },
+      { icon: "chop", text: "Roll den Teig auf einer bemehlten Fläche zu fingerdicken Strängen und schneide sie in 2 cm lange Stücke." },
+      { icon: "boil", text: "Koche die Nockerl portionsweise in leicht siedendem Salzwasser, bis sie an die Oberfläche steigen, etwa 2 bis 3 Minuten. Mit dem Schaumlöffel herausheben.", timer: 180 },
+      { icon: "pan", text: "Lass {Butter} in einer großen Pfanne auf mittlerer Hitze aufschäumen, gib {Salbeiblätter} dazu und brate sie 1 Minute knusprig. Schwenk die Nockerl darin.", timer: 60 },
+      { icon: "serve", text: "Mit gehobeltem {Parmesan} servieren." }
+    ]
+  },
+  {
+    id: "keema", name: "Mildes Keema – Faschiertes-Curry mit Erbsen", origin: "Indien", flag: "IN", time: 25,
+    colors: ["#B5482F", "#F5F1E8", "#7F9E5E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Basmatireis", 250, "g", "dry"], ["Rinderfaschiertes", 400, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Ingwer", 2, "cm", "veg"], ["Milde Currypaste oder Currypulver", 2, "TL", "pantry"], ["Gehackte Paradeiser (Dose)", 1, "Dose", "dry"], ["Erbsen", 200, "g", "frozen"], ["Naturjoghurt", 150, "g", "fresh"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Koche {Basmatireis} nach Packung, etwa 12 Minuten.", timer: 720 },
+      { icon: "chop", text: "Schäle {Zwiebel} und hacke sie fein. Presse {Knoblauch}. Schäle {Ingwer} mit einem Teelöffel und reibe ihn fein." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf mittlerer Hitze. Brate die Zwiebel 4 Minuten weich, dann Knoblauch, Ingwer und {Milde Currypaste oder Currypulver} 1 Minute.", timer: 300 },
+      { icon: "pan", text: "Gib {Rinderfaschiertes} dazu und brate es auf starker Hitze 5 Minuten krümelig, bis es nicht mehr rosa ist.", timer: 300 },
+      { icon: "boil", text: "Gieß {Gehackte Paradeiser (Dose)} dazu, salze und lass alles 8 Minuten köcheln. Rühr {Erbsen} für die letzten 3 Minuten ein.", timer: 480 },
+      { icon: "serve", text: "Mit Reis und je einem Klecks {Naturjoghurt} servieren." }
+    ]
+  },
+  {
+    id: "salsicciabohnen", name: "Toskanische Salsiccia-Bohnen-Pfanne mit Brot", origin: "Italien", flag: "IT", time: 25,
+    colors: ["#C9503A", "#F4ECDF", "#E9C98E", "#7F9E5E"], kid: "",
+    ingredients: [
+      ["Salsiccia oder grobe Bratwurst", 400, "g", "meat"], ["Weiße Bohnen (Dose)", 2, "Dose", "dry"], ["Gehackte Paradeiser (Dose)", 1, "Dose", "dry"], ["Zwiebel", 1, "Stk", "veg"], ["Knoblauch", 2, "Zehe", "veg"], ["Rosmarin", 1, "Zweig", "veg"], ["Babyspinat", 100, "g", "veg"], ["Olivenöl", 1, "EL", "pantry"], ["Ciabatta", 1, "Stk", "bread"], ["Parmesan", 30, "g", "fresh"]
+    ],
+    steps: [
+      { icon: "chop", text: "Drück das Brät aus der Haut von {Salsiccia oder grobe Bratwurst} und forme kleine Bällchen. Schäle {Zwiebel} und hacke sie fein, presse {Knoblauch}." },
+      { icon: "pan", text: "Erhitze {Olivenöl} in einer großen Pfanne auf mittlerer bis starker Hitze. Brate die Wurstbällchen 5 Minuten rundum braun.", timer: 300 },
+      { icon: "pan", text: "Gib Zwiebel, Knoblauch und die Nadeln von {Rosmarin} dazu und brate sie 2 Minuten mit.", timer: 120 },
+      { icon: "boil", text: "Gieß {Weiße Bohnen (Dose)} ab, spül sie und gib sie mit {Gehackte Paradeiser (Dose)} in die Pfanne. 10 Minuten köcheln lassen, bis die Sauce etwas eindickt. Salzen.", timer: 600 },
+      { icon: "mix", text: "Rühr {Babyspinat} unter, bis er zusammenfällt." },
+      { icon: "serve", text: "Mit geriebenem {Parmesan} bestreuen und mit {Ciabatta} zum Tunken servieren." }
+    ]
+  },
+  {
+    id: "mapotofu", name: "Milder Mapo-Tofu mit Faschiertem und Reis", origin: "China", flag: "CN", time: 25,
+    colors: ["#B5482F", "#F5F1E8", "#F4ECDF", "#8FAE7F"], kid: "",
+    ingredients: [
+      ["Jasminreis", 250, "g", "dry"], ["Tofu natur (fest)", 400, "g", "fresh"], ["Schweinefaschiertes", 200, "g", "meat"], ["Knoblauch", 2, "Zehe", "veg"], ["Ingwer", 2, "cm", "veg"], ["Frühlingszwiebeln", 2, "Stk", "veg"], ["Sojasauce (salzreduziert)", 3, "EL", "pantry"], ["Hoisinsauce", 2, "EL", "pantry"], ["Speisestärke", 1, "TL", "pantry"], ["Öl", 1, "EL", "pantry"]
+    ],
+    steps: [
+      { icon: "rice", text: "Wasch {Jasminreis}, koch ihn mit der eineinhalbfachen Menge Wasser auf und lass ihn mit Deckel auf kleinster Flamme 15 Minuten quellen.", timer: 900 },
+      { icon: "chop", text: "Schneide {Tofu natur (fest)} in 2 cm Würfel. Hacke {Knoblauch} fein und reibe geschälten {Ingwer}. Schneide {Frühlingszwiebeln} in Ringe." },
+      { icon: "mix", text: "Verrühre {Sojasauce (salzreduziert)}, {Hoisinsauce}, {Speisestärke} und 150 ml Wasser in einer Tasse." },
+      { icon: "pan", text: "Erhitze {Öl} in einer großen Pfanne auf starker Hitze. Brate {Schweinefaschiertes} 4 Minuten krümelig, gib Knoblauch und Ingwer dazu und brate 1 Minute weiter.", timer: 300 },
+      { icon: "boil", text: "Gieß die Sauce dazu, leg die Tofuwürfel hinein und lass alles 4 Minuten sanft köcheln, bis die Sauce glänzt und dick ist. Den Tofu nur vorsichtig wenden, damit er ganz bleibt.", timer: 240 },
+      { icon: "serve", text: "Mit Frühlingszwiebeln bestreuen und mit Reis servieren. Wer es scharf mag, gibt bei sich Chiliöl dazu." }
+    ]
+  },
+  {
+    id: "lahmacun", name: "Türkische Fladen mit Faschiertem (Lahmacun-Art)", origin: "Türkei", flag: "TR", time: 25, wait: 12,
+    colors: ["#B5482F", "#F4ECDF", "#7F9E5E", "#E9C98E"], kid: "",
+    ingredients: [
+      ["Pizzateig (Kühlregal)", 1, "Packung", "fresh"], ["Lammfaschiertes oder Rinderfaschiertes", 300, "g", "meat"], ["Zwiebel", 1, "Stk", "veg"], ["Tomatenmark", 2, "EL", "pantry"], ["Paprikapulver edelsüß", 1, "TL", "pantry"], ["Kreuzkümmel", 0.5, "TL", "pantry"], ["Petersilie", 0.5, "Bund", "veg"], ["Naturjoghurt", 200, "g", "fresh"], ["Zitrone", 1, "Stk", "veg"], ["Gurke", 1, "Stk", "veg"]
+    ],
+    steps: [
+      { icon: "oven", text: "Heize den Ofen auf 240 Grad Ober-/Unterhitze vor, so heiß wie möglich." },
+      { icon: "chop", text: "Schäle {Zwiebel} und reibe sie fein. Hacke die Hälfte von {Petersilie} fein." },
+      { icon: "mix", text: "Knete {Lammfaschiertes oder Rinderfaschiertes} mit Zwiebel, gehackter Petersilie, {Tomatenmark}, {Paprikapulver edelsüß}, {Kreuzkümmel} und 1 TL Salz zu einer glatten Paste." },
+      { icon: "mix", text: "Roll {Pizzateig (Kühlregal)} samt Backpapier aufs Blech und schneide ihn in 4 längliche Fladen. Streich die Fleischpaste hauchdünn bis an den Rand darauf." },
+      { icon: "oven", text: "Backe die Fladen 10 bis 12 Minuten auf der untersten Schiene, bis der Rand knusprig und das Fleisch durch ist.", timer: 720 },
+      { icon: "serve", text: "Schneide {Gurke} in Stifte und {Zitrone} in Spalten. Fladen mit Zitronensaft beträufeln, mit restlicher Petersilie und Gurke belegen und mit {Naturjoghurt} servieren. Zum Essen einrollen." }
+    ]
   }
 ];
 
@@ -2369,6 +2519,7 @@ const TAGS = {
   cordonbleuhuhn: ["huhn", "ofen", "österreichisch"], tortelliniauflauf: ["fleisch", "ofen", "auflauf", "pasta", "rahm"], gefuellteofenerdaepfel: ["fleisch", "ofen", "österreichisch"], wuerstelblech: ["fleisch", "ofen", "österreichisch", "onepot"], polentaschnitten: ["vegetarisch", "pfanne", "mediterran"], lachslaibchen: ["fisch", "pfanne", "fingerfood"], sushibowl: ["fisch", "asiatisch", "reis", "bowl"], ratatouillecouscous: ["vegetarisch", "topf", "mediterran"], paellahuhn: ["huhn", "pfanne", "reis", "mediterran", "onepot"], saltimbocca: ["huhn", "pfanne", "mediterran"],
   flammkuchen: ["fleisch", "ofen", "fingerfood"], krautroulandenauflauf: ["faschiert", "ofen", "auflauf", "österreichisch"], topfengriessauflauf: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], bauernomelett: ["fleisch", "pfanne", "österreichisch", "ei"], mohnnudeln: ["vegetarisch", "süß", "österreichisch", "pasta"], kaeferbohnensalat: ["vegetarisch", "österreichisch", "ei"], pitapizza: ["fleisch", "ofen", "fingerfood", "mediterran"], piroggen: ["vegetarisch", "pfanne"], okonomiyaki: ["fleisch", "pfanne", "asiatisch", "ei"], cashewhuhn: ["huhn", "pfanne", "asiatisch", "reis"],
   putenpreiselbeer: ["fleisch", "pfanne", "österreichisch", "rahm"], sauerkrautauflauf: ["fleisch", "ofen", "auflauf", "österreichisch"], zandersauerkraut: ["fisch", "pfanne", "österreichisch", "rahm"], scheiterhaufen: ["vegetarisch", "ofen", "auflauf", "süß", "österreichisch"], weihnachtsblech: ["huhn", "ofen", "onepot"], kuerbisrisotto: ["vegetarisch", "topf", "reis", "mediterran", "onepot"], raclettekartoffeln: ["vegetarisch", "ofen", "fingerfood"], chickenpotpie: ["huhn", "ofen", "auflauf", "rahm"], gyudon: ["fleisch", "asiatisch", "reis", "bowl"], croquemonsieur: ["fleisch", "ofen", "fingerfood"],
+  speckknoedel: ["fleisch", "topf", "österreichisch"], gefuelltechampignons: ["faschiert", "ofen", "österreichisch"], hirsepfanne: ["vegetarisch", "pfanne", "onepot"], huhnreisfleisch: ["huhn", "topf", "österreichisch", "reis", "onepot"], lachsroesti: ["fisch", "pfanne"], topfenerdaepfelnockerl: ["vegetarisch", "topf", "österreichisch"], keema: ["faschiert", "pfanne", "orientalisch", "reis"], salsicciabohnen: ["fleisch", "pfanne", "mediterran"], mapotofu: ["faschiert", "pfanne", "asiatisch", "reis"], lahmacun: ["faschiert", "ofen", "orientalisch", "fingerfood"],
   frittata: ["vegetarisch", "ei", "ofen", "fingerfood"], fischstaebchen: ["fisch", "pfanne", "fingerfood"],
   friedrice: ["huhn", "reis", "asiatisch", "pfanne"], kuerbissuppe: ["vegetarisch", "suppe", "asiatisch", "topf"],
   falafel: ["vegetarisch", "ofen", "orientalisch", "fingerfood"], koettbullar: ["fleisch", "pfanne", "nordisch"],
